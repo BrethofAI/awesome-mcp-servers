@@ -4,13 +4,16 @@ url: https://kling.ai/app/mcp/guide
 category: design-creative
 category_label: Design & Creative
 tagline: 'Kling''s hosted server for its image and video models (`https://kling.ai/mcp/plugin`,
-  Streamable HTTP; OAuth with a Kling Global account): text-to-image and image-to-image,
-  text-to-video, image-to-video, multimodal reference video and motion control, task status,
-  credit balance, media uploads, and creating, editing and deleting reusable Elements on
-  your account. Generation spends only paid credits from your personal workspace; bonus credits
-  and off-peak free generation do not work through MCP ([credit rules](https://kling.ai/app/mcp/guide)). China-region
-  accounts use a separate server (`https://klingai.com/mcp/plugin`). The server source is
-  not public; Kling''s client plugins are MIT. Official registry `io.github.klingai-dev/kling-ai`.'
+  Streamable HTTP; OAuth with a Kling Global account): text-to-image and image-to-image, text-to-video,
+  image-to-video, multimodal reference video and motion control, task status, credit balance,
+  media uploads, and creating, editing and deleting reusable Elements on your account. Generation
+  spends only paid credits from your personal workspace; bonus credits and off-peak free generation
+  do not work through MCP ([credit rules](https://kling.ai/app/mcp/guide)). China-region accounts
+  use a separate server (`https://klingai.com/mcp/plugin`). The server source is not public;
+  Kling''s MIT client plugins and setup steps for Claude Code, GitHub Copilot CLI, VS Code,
+  Antigravity CLI and Gemini CLI are in [klingai-tech/claude-plugin](https://github.com/klingai-tech/claude-plugin)
+  (China accounts: [claude-plugin-cn](https://github.com/klingai-tech/claude-plugin-cn)). Official
+  registry `io.github.klingai-dev/kling-ai`.'
 tags:
 - official
 - mutating
@@ -19,4 +22,4 @@ tags:
 list: mcp-servers
 added: '2026-11-14'
 category_order: 12
-verified: '2026-11-14'
+verified: '2026-11-30'
