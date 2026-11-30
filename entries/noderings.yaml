@@ -3,8 +3,8 @@ slug: noderings
 url: https://docs.noderings.com/docs/client-guides/mcp
 category: operations-infrastructure
 category_label: Operations & Infrastructure
-tagline: 'Search hosting plans and manage virtual machines, one-click apps and GeoDNS
-  on the NodeRings marketplace. Official hosted MCP server at `https://mcp.noderings.com/mcp`
+tagline: 'Search hosting plans and manage virtual machines, snapshots, DNS records
+  and support tickets on the NodeRings marketplace. Official hosted MCP server at `https://mcp.noderings.com/mcp`
   (Streamable HTTP, OAuth 2.0 with PKCE). Sign in with a NodeRings account; creating
   a VM spends prepaid credit and deleting a VM is permanent. No public server source
   or licence.'
