@@ -1,0 +1,22 @@
+name: Transformer.gg
+slug: transformer-gg
+url: https://transformer.gg/mcp
+category: communication
+category_label: Communication
+tagline: 'Transformer.gg''s hosted server (`https://transformer.gg/mcp`, streamable HTTP)
+  for booking sponsored posts from X and LinkedIn creators: search creators, send offers,
+  book a launch day, and run an open brief. OAuth sign-in, or a workspace key
+  (`tf_live_…`) for a headless agent. A second endpoint, `https://transformer.gg/mcp/public`,
+  returns the suggested price of one sponsored post and needs no key. Sending an offer
+  is free. The brand''s card is charged when a creator accepts, and the fee on a paid
+  offer is 20%. Creators write their own posts. Free to join. Public source:
+  https://github.com/NBV-AppFactory/transformer-mcp. Transformer.gg is part of North
+  Bay Ventures (North Bay Opco I, Inc., Miami, Florida). The founder is Jon Oringer,
+  who founded Shutterstock.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-11-30'
+category_order: 7
