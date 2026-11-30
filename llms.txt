@@ -1,27 +1,29 @@
 # awesome-mcp-servers
 
-> Maintained by Brethof AI.
+> A curated catalog of working MCP servers for Claude Desktop and other clients, labeling each entry by publisher, runtime, and mutation capabilities.
+
+The project is a maintained list, not executable code, organized into categories like web search, databases, and infrastructure. It verifies that listed servers are real, working, and honest, removing entries that stop functioning. Each entry includes metadata such as whether it is official or community-built, local or hosted, and if it requires paid accounts or crypto payments.
 
 ## Docs
 
-- [awesome-mcp-servers](https://raw.githubusercontent.com/BrethofAI/awesome-mcp-servers/main/README.md): Maintained by Brethof AI.
+- [awesome-mcp-servers](https://raw.githubusercontent.com/BrethofAI/awesome-mcp-servers/main/README.md): A catalog of real, working, and honest MCP servers, labelled by publisher, runtime, and mutation capabilities.
 - [Why this list exists](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#why-this-list-exists): Inclusion criteria for real, working, honest MCP servers, plus labeling rules for publishers, runtime, and payment methods.
 - [Legend](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#legend): Definitions for labels indicating publisher type, mutation capability, runtime location, payment requirements, and listing recency.
-- [Reference servers (MCP steering group)](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#reference-servers-mcp-steering-group): Reference implementations maintained by the MCP steering group, kept in modelcontextprotocol/servers.
-- [Files, Filesystem & Local Data](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#files-filesystem--local-data)
-- [Web Search & Browsing](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#web-search--browsing)
-- [Browser Automation](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#browser-automation)
-- [Source Control](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#source-control)
-- [Issue Trackers & Project Management](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#issue-trackers--project-management)
-- [Communication](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#communication)
-- [Relational Databases](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#relational-databases)
-- [NoSQL & Document Databases](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#nosql--document-databases)
-- [Vector & Memory Stores](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#vector--memory-stores)
-- [Productivity & Notes](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#productivity--notes)
-- [Design & Creative](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#design--creative)
-- [Operations & Infrastructure](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#operations--infrastructure)
-- [AI & ML Platforms](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#ai--ml-platforms)
-- [Specialised / Vertical](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#specialised--vertical)
-- [Frameworks & SDKs for Building MCP Servers](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#frameworks--sdks-for-building-mcp-servers)
+- [Reference servers (MCP steering group)](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#reference-servers-mcp-steering-group): Official reference implementations from the MCP steering group, including filesystem, git, memory, and sequential thinking servers.
+- [Files, Filesystem & Local Data](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#files-filesystem--local-data): Local file and Obsidian vault servers for reading, searching, editing, and executing commands.
+- [Web Search & Browsing](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#web-search--browsing): Servers for web search, browsing, screenshots, and library documentation retrieval.
+- [Browser Automation](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#browser-automation): Servers for browser automation, Chrome debugging, and full macOS system control.
+- [Source Control](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#source-control): Official servers for Gitea, GitHub, and GitLab repository, issue, and CI management.
+- [Issue Trackers & Project Management](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#issue-trackers--project-management): Hosted servers for Asana, Atlassian, Linear, Orbit, and Trello project management.
+- [Communication](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#communication): Desktop notifications, social media drafting and scheduling, and bulk publishing tools for various platforms.
+- [Relational Databases](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#relational-databases): Official and community MCP servers for ClickHouse, MySQL, Postgres, and Supabase with read/write controls.
+- [NoSQL & Document Databases](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#nosql--document-databases): Official MCP servers for MongoDB and Neo4j, supporting local execution or hosted cloud endpoints.
+- [Vector & Memory Stores](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#vector--memory-stores): Hosted team knowledge bases and persistent cross-session memory systems for AI agents.
+- [Productivity & Notes](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#productivity--notes): Servers for managing notes, calendars, and personal productivity workflows.
+- [Design & Creative](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#design--creative): MCP servers for design and creative tools, including ArtiGram, Cadre, Figma, and Framethrower, with their specific capabilities.
+- [Operations & Infrastructure](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#operations--infrastructure): MCP servers for operations and infrastructure, covering AWS, Azure, Cloudflare, and Datadog, with their respective deployment options.
+- [AI & ML Platforms](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#ai--ml-platforms): MCP servers for AI and ML platforms, including ai-model-watch, aident-loadout, and api-market, with their specific functions.
+- [Specialised / Vertical](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#specialised--vertical): MCP servers for specialised verticals, including agent-payment-node and aiagentcycle, detailing their specific operational capabilities.
+- [Frameworks & SDKs for Building MCP Servers](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#frameworks--sdks-for-building-mcp-servers): Python, Go, TypeScript, and community frameworks for building MCP servers, including FastMCP, mcp-go, and xmcp.
 - [Discovery hubs](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#discovery-hubs): Reference repositories, community lists, and hosted registries for discovering new MCP servers.
 - [Related work](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#related-work): Curated lists of AI coding agents, local AI tools, and privacy-focused AI architectures.
