@@ -7,7 +7,7 @@
 - [awesome-mcp-servers](https://raw.githubusercontent.com/BrethofAI/awesome-mcp-servers/main/README.md): Maintained by Brethof AI.
 - [Why this list exists](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#why-this-list-exists): Inclusion criteria for real, working, honest MCP servers, plus labeling rules for publishers, runtime, and payment methods.
 - [Legend](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#legend): Definitions for labels indicating publisher type, mutation capability, runtime location, payment requirements, and listing recency.
-- [Reference servers (MCP steering group)](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#reference-servers-mcp-steering-group): Official reference implementations from the MCP steering group, including filesystem, git, memory, and sequential thinking servers.
+- [Reference servers (MCP steering group)](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#reference-servers-mcp-steering-group): Reference implementations maintained by the MCP steering group, kept in modelcontextprotocol/servers.
 - [Files, Filesystem & Local Data](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#files-filesystem--local-data)
 - [Web Search & Browsing](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#web-search--browsing)
 - [Browser Automation](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#browser-automation)
