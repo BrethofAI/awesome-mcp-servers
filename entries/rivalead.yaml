@@ -1,0 +1,14 @@
+name: Rivalead
+slug: rivalead
+url: https://rivalead.com/integrations/mcp-server
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: Track competitor pricing changes, compare positioning, and prepare sales battlecards. Hosted Streamable HTTP with a workspace token and optional workspace actions.
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-02'
+category_order: 15
+verified: '2026-12-02'
