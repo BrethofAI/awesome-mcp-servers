@@ -70,7 +70,7 @@ official one; if forks compete, the most active fork wins.
 - [Design & Creative](#design--creative) (16)
 - [Operations & Infrastructure](#operations--infrastructure) (15)
 - [AI & ML Platforms](#ai--ml-platforms) (7)
-- [Specialised / Vertical](#specialised--vertical) (45)
+- [Specialised / Vertical](#specialised--vertical) (46)
 - [Frameworks & SDKs for Building MCP Servers](#frameworks--sdks-for-building-mcp-servers) (5)
 
 <!-- The list below is generated from entries/*.yaml by scripts/gen_awesome_readme.py. Edit the YAML, not this section. -->
@@ -488,6 +488,8 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 - **[pocket-drives](https://github.com/RevList/pocket-drives-mcp)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   Search, quote, and check availability for peer-to-peer luxury, exotic, and EV car rentals from independent hosts (five US markets at listing time). Hosted at `https://pocketdrives.ai/mcp`, no auth; it does not book, which happens in the iOS app or on pocketdrives.ai. No public source or licence.  
   <sub>★ 0 · last push 2026-08-21</sub>
+- **[Rivalead](https://rivalead.com/integrations/mcp-server)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
+  Track competitor pricing changes, compare positioning, and prepare sales battlecards. Hosted Streamable HTTP with a workspace token and optional workspace actions.
 - **[robot-speed](https://www.robot-speed.com/mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   SEO tools: 12 free audit tools with no account at `https://www.robot-speed.com/api/mcp/free`; the full 39-tool server at `/api/mcp` (OAuth) also manages content, Search Console data, and reports, and needs a Robot Speed subscription after its trial. No public server source.
 - **[sitepatent](https://sitepatent.com/mcp)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
