@@ -1,0 +1,19 @@
+name: Vidmoat
+slug: vidmoat
+url: https://developer.vidmoat.com/developer
+category: design-creative
+category_label: Design & Creative
+tagline: 'Vidmoat''s hosted server (`https://api.vidmoat.com/api/mcp`, Streamable HTTP; OAuth
+  or API key) for a web video editor: agents import footage, edit a real multi-track
+  timeline with captions, color, audio and reframing commands, preview frames and render
+  MP4s that a person can review in the web editor. Test keys work on every plan; live
+  keys need the Studio plan ($49 a month). Also a REST API with an OpenAPI spec at `https://api.vidmoat.com/openapi.json`.
+  Official registry `com.vidmoat/vidmoat`. No public server source.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-04'
+category_order: 12
+verified: '2026-12-04'
