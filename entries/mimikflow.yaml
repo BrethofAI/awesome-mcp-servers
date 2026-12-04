@@ -1,0 +1,21 @@
+name: MimikFlow
+slug: mimikflow
+url: https://mimikflow.com/features/mcp
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: Sales prospecting from your AI client. Finds hot leads (dated buying signals
+  such as fundraising, hiring or a new role; people engaging with your or competitors'
+  posts; profile visitors), runs multichannel follow-up across LinkedIn, email and WhatsApp,
+  lists who to call first, surfaces replies to approve and books meetings. Hosted at `https://mimikflow.com/api/mcp`
+  (Streamable HTTP, OAuth 2.1, 82 tools); launching, sending or dropping a prospect
+  waits for your go. Needs a paid MimikFlow plan (14-day free trial). No public server
+  source or licence.
+tags:
+- official
+- mutating
+- hosted
+- paid
+list: mcp-servers
+added: '2026-12-04'
+category_order: 15
+verified: '2026-12-04'
