@@ -1,0 +1,18 @@
+name: threenative-asset-mcp
+slug: threenative-asset-mcp
+url: https://github.com/ThreeNativeHQ/threenative-asset-mcp
+category: design-creative
+category_label: Design & Creative
+tagline: 'Local stdio server (`npx -y threenative-asset-mcp`) that lets an agent search,
+  inspect and download game-ready 3D models, textures, HDRIs, animations and audio from
+  many sources (Fab, Poly Haven, ambientCG, Sketchfab, Kenney and others), and converts
+  owned Unreal/Fab and Unity packs to GLB. Discovery tools are read-only; download tools
+  write only inside their own directories and record each asset''s license. Some providers
+  need a token or login. Experimental. MIT.'
+tags:
+- official
+- mutating
+- local
+list: mcp-servers
+added: '2026-12-04'
+category_order: 12
