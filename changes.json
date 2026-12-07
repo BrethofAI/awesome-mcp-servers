@@ -1,144 +1,150 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-07",
  "since": true,
  "changes": [
   {
    "slug": "agent-notifications",
    "name": "agent-notifications",
    "kind": "release",
-   "detail": "v1.51.4 → v1.51.5 (2026-11-25)"
-  },
-  {
-   "slug": "agent-payment-node",
-   "name": "agent-payment-node",
-   "kind": "release",
-   "detail": "v0.5.110 → v0.5.118 (2026-11-25)"
+   "detail": "v1.51.5 → v1.51.6 (2026-12-04)"
   },
   {
    "slug": "agent-qa",
    "name": "agent-qa",
    "kind": "release",
-   "detail": "v0.3.10 → v0.3.12 (2026-11-24)"
+   "detail": "v0.3.12 → v0.3.14 (2026-12-05)"
   },
   {
-   "slug": "blender-mcp",
-   "name": "mcp-for-blender",
-   "kind": "licence",
-   "detail": "MIT → GPL-3.0"
+   "slug": "apple-notes",
+   "name": "apple-notes",
+   "kind": "release",
+   "detail": "v2.16.11 → v2.16.14 (2026-12-06)"
+  },
+  {
+   "slug": "aws",
+   "name": "aws",
+   "kind": "release",
+   "detail": "2026.11.20261119223057 → 2026.12.20261203101533 (2026-12-03)"
+  },
+  {
+   "slug": "brethof-brain",
+   "name": "brethof-brain",
+   "kind": "title",
+   "detail": "homepage title was «brethof-brain — memory for AI agents that answers before you ask», now «Brethof Keel: your AI agents stop starting from zero»"
   },
   {
    "slug": "chrome-devtools",
    "name": "chrome-devtools",
    "kind": "release",
-   "detail": "chrome-devtools-mcp-v1.13.0 → chrome-devtools-mcp-v1.14.0 (2026-11-24)"
+   "detail": "chrome-devtools-mcp-v1.14.0 → chrome-devtools-mcp-v1.15.0 (2026-12-02)"
   },
   {
    "slug": "claimidx",
    "name": "claimidx",
    "kind": "release",
-   "detail": "v0.7.31 → v0.7.32 (2026-11-29)"
+   "detail": "v0.7.32 → v0.7.34 (2026-12-05)"
   },
   {
-   "slug": "cloudgpu-mcp",
-   "name": "CloudGPU MCP",
+   "slug": "clickhouse",
+   "name": "clickhouse",
    "kind": "release",
-   "detail": "python-v0.1.0 → agent-desktop-2026.11.29 (2026-11-29)"
+   "detail": "v0.7.0 → v0.8.0 (2026-11-30)"
+  },
+  {
+   "slug": "coding-tools-mcp",
+   "name": "coding-tools-mcp",
+   "kind": "release",
+   "detail": "v0.2.5 → v0.2.6 (2026-12-02)"
   },
   {
    "slug": "context7",
    "name": "context7",
    "kind": "release",
-   "detail": "@upstash/context7-mcp@4.7.3 → @upstash/context7-mcp@4.9.1 (2026-11-27)"
+   "detail": "@upstash/context7-mcp@4.9.1 → @upstash/context7-mcp@4.9.6 (2026-12-06)"
   },
   {
    "slug": "contextstream",
    "name": "contextstream",
    "kind": "release",
-   "detail": "v1.0.95 → v1.0.122 (2026-11-29)"
+   "detail": "v1.0.122 → v1.0.159 (2026-12-06)"
   },
   {
    "slug": "dchub",
    "name": "dchub",
    "kind": "release",
-   "detail": "v2.12.62 → v2.12.67 (2026-11-29)"
+   "detail": "v2.12.67 → v2.12.69 (2026-12-06)"
   },
   {
    "slug": "fastmcp",
    "name": "fastmcp",
    "kind": "release",
-   "detail": "v4.2.4 → v4.2.6 (2026-11-25)"
-  },
-  {
-   "slug": "github",
-   "name": "github",
-   "kind": "release",
-   "detail": "v2.2.0 → v2.3.0 (2026-11-24)"
+   "detail": "v4.2.6 → v4.2.7 (2026-12-04)"
   },
   {
    "slug": "google-workspace",
    "name": "google-workspace",
    "kind": "release",
-   "detail": "v2.6.0 → v2.8.0 (2026-11-29)"
+   "detail": "v2.8.0 → v2.9.0 (2026-12-06)"
   },
   {
    "slug": "grafana",
    "name": "grafana",
    "kind": "release",
-   "detail": "v2.3.0 → v2.4.0 (2026-11-24)"
+   "detail": "v2.4.0 → v2.5.0 (2026-12-02)"
+  },
+  {
+   "slug": "helm",
+   "name": "helm",
+   "kind": "release",
+   "detail": "v1.4.3 → v1.4.4 (2026-12-04)"
   },
   {
    "slug": "huggingface",
    "name": "huggingface",
    "kind": "release",
-   "detail": "v0.4.38 → v0.5.1 (2026-11-27)"
+   "detail": "v0.5.1 → v0.5.4 (2026-12-04)"
   },
   {
-   "slug": "mongodb",
-   "name": "mongodb",
+   "slug": "kubernetes",
+   "name": "kubernetes",
    "kind": "release",
-   "detail": "v3.3.0 → v3.4.0 (2026-11-24)"
+   "detail": "v4.2.3 → v4.2.4 (2026-12-03)"
   },
   {
-   "slug": "neo4j",
-   "name": "neo4j",
+   "slug": "mcp-go",
+   "name": "mcp-go",
    "kind": "release",
-   "detail": "v2.1.1 → v2.1.2 (2026-11-23)"
-  },
-  {
-   "slug": "orkas-video-studio",
-   "name": "orkas-video-studio",
-   "kind": "release",
-   "detail": "v2026.11.17 → v2026.11.27 (2026-11-27)"
+   "detail": "v1.8.0 → v1.9.0 (2026-11-30)"
   },
   {
    "slug": "remcp",
    "name": "remcp",
    "kind": "release",
-   "detail": "v0.2.264 → v0.2.276 (2026-11-29)"
+   "detail": "v0.2.276 → v0.2.287 (2026-12-07)"
   },
   {
-   "slug": "supabase",
-   "name": "supabase",
+   "slug": "runapi",
+   "name": "runapi",
    "kind": "release",
-   "detail": "mcp-server-supabase-v0.19.0 → mcp-server-supabase-v0.21.0 (2026-11-26)"
+   "detail": "v0.17.0 → v0.18.0 (2026-11-30)"
   },
   {
    "slug": "tale",
    "name": "tale",
    "kind": "release",
-   "detail": "v0.5.107 → v0.5.111 (2026-11-29)"
+   "detail": "v0.5.111 → v0.5.113 (2026-12-02)"
   },
   {
    "slug": "telegram",
    "name": "telegram",
    "kind": "release",
-   "detail": "v3.3.28 → v3.3.45 (2026-11-29)"
+   "detail": "v3.3.45 → v3.3.63 (2026-12-06)"
   },
   {
-   "slug": "xmcp",
-   "name": "xmcp",
-   "kind": "release",
-   "detail": "@xmcp-dev/compiler@1.10.0 → @xmcp-dev/compiler@1.13.4 (2026-11-26)"
+   "slug": "trends-mcp",
+   "name": "trends-mcp",
+   "kind": "gone",
+   "detail": "GitHub no longer has trendsmcp-ai/Trends-MCP"
   }
  ]
 }
