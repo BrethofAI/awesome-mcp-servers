@@ -9,7 +9,8 @@ tagline: 'DropSlop''s hosted server (`https://dropslop.ai/mcp`, Streamable HTTP)
   person. No key is needed for a few calls a day; an API key from a free account raises the
   allowance, and paid plans exist. Some tools can save data to your account (a voice profile,
   a public "Checked with DropSlop" mark). Official MCP Registry id `ai.dropslop/dropslop`.
-  MIT.'
+  The linked repository (MIT) holds the setup docs, the registry manifest and an Agent Skill.
+  No public server source.'
 tags:
 - official
 - mutating
