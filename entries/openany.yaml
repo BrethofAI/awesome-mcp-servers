@@ -1,0 +1,14 @@
+name: openany
+slug: openany
+url: https://github.com/siopenany/openany-mcp
+category: ai-ml-platforms
+category_label: AI & ML Platforms
+tagline: 'The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models and 4,200+ APIs, one key, pay per use, no subscriptions. Hosted at `https://mcp.openany.si/` (Streamable HTTP); no key needed to connect. Official registry name `si.openany/openany`. MIT. Published by Alephant AI LLC.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-11-16'
+category_order: 14
+verified: '2026-11-16'
