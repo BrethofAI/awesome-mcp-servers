@@ -1,0 +1,16 @@
+name: keenable
+slug: keenable
+url: https://github.com/keenableai/keenable-mcp
+category: web-search-browsing
+category_label: Web Search & Browsing
+tagline: 'Keenable web search and page fetch over its own index: `search_web_pages`
+  and `fetch_page_content` (up to 20 URLs per call, returned as markdown). Hosted
+  at `https://api.keenable.ai/mcp` with an `X-API-Key` header (100K requests a month
+  free per organization); keyless use is rate-limited to 1,000 requests an hour per IP.
+  With a key it also offers web monitors.'
+tags:
+- official
+- hosted
+list: mcp-servers
+added: '2026-12-08'
+category_order: 3
