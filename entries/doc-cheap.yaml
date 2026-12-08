@@ -1,0 +1,24 @@
+name: doc.cheap
+slug: doc-cheap
+url: https://doc.cheap/mcp
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'doc.cheap''s server for reading identity documents: give it a photo or scan
+  of a passport, national ID card or driver''s licence and it returns the printed fields,
+  the MRZ included, as structured JSON (6 tools: scan a document, check the credit balance,
+  search the API docs, and list, read or delete stored results; the documentation pages
+  as resources and four prompts). Hosted at `https://mcp.doc.cheap/mcp` (Streamable
+  HTTP; the key goes in `X-Doc-Cheap-Api-Key` or `Authorization: Bearer`), or local over
+  stdio with `npx -y @doc-cheap/mcp`. Without a key it uses the public sandbox key, for
+  synthetic test images only: that key keeps a record of every scan for one year that
+  no key can read, list or delete. An account key comes with 100 free recognitions every
+  month and lists or deletes its own stored results; `delete_scan` is final. Handles
+  identity-document data. MIT source at https://github.com/cheap-doc/ocr-mcp.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-08'
+category_order: 15
+verified: '2026-12-08'
