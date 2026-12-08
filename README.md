@@ -517,6 +517,8 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   <sub>★ 2 · last push 2026-11-14</sub>
 - **[wine-labs](https://winelabs.ai/agents)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted 💰 paid  
   Fine-wine market data: wine and LWIN matching, retail and auction prices, exchange order books, merchants, and critic data, plus cellar CSV/Excel processing jobs. Hosted at `https://chat.wine-labs.com/mcp` (browser OAuth). Billed in credits: existing API allowance, monthly from $25, or pay-as-you-go from $5. No public server source.
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** — 🆕 new 🏷️ official ⚠️ mutating 🪙 crypto  
+  MIT-licensed Streamable HTTP MCP pair: keyless read-only docs (`https://imbawallet.com/mcp/docs`, `npx -y @imba_wallet/agent-mcp-docs`) and Ed25519-signed prepaid spend (`https://imbawallet.com/mcp/spend`) for virtual Visa/Mastercard cards (Apple Pay/Google Pay, 3-D Secure), 150+ country travel eSIMs, and 20,000+ digital gift cards. Enforces prepaid balance caps with zero crypto-withdrawal endpoints.
 
 ## Frameworks & SDKs for Building MCP Servers
 
