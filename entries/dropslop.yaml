@@ -1,0 +1,19 @@
+name: DropSlop
+slug: dropslop
+url: https://github.com/DropSlop/dropslop-mcp
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'DropSlop''s hosted server (`https://dropslop.ai/mcp`, Streamable HTTP), an AI-writing
+  checker: it marks the sentences and phrases in a text that read as AI-written, so a person
+  can fix them (`dropslop_xray`, `dropslop_detect`). A mark is a signal, not a verdict on a
+  person. No key is needed for a few calls a day; an API key from a free account raises the
+  allowance, and paid plans exist. Some tools can save data to your account (a voice profile,
+  a public "Checked with DropSlop" mark). Official MCP Registry id `ai.dropslop/dropslop`.
+  MIT.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-08'
+category_order: 15
