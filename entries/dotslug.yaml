@@ -1,0 +1,24 @@
+name: Dotslug
+slug: dotslug
+url: https://dotslug.com/mcp-server
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'Dotslug''s hosted server (`https://dotslug.com/mcp`, Streamable HTTP) for
+  domain and username availability checks (4 read-only tools): check domains and
+  handles together (`check_name`), check domains across 30 curated TLDs or any
+  valid ICANN TLD with neutral 7-registrar annual renewal, Year-1, and 3-year
+  total pricing and zero affiliate links (`check_domains`), check 30 developer,
+  creator, and social usernames with 3-state verdicts (`available`, `taken`,
+  `uncertain`) (`check_handles`), or screen candidate names in parallel
+  (`check_batch`). Discovery (`initialize`, `tools/list`) and Core checks work
+  without a key (15 units/24h anonymous trial); an optional Bearer or `X-API-Key`
+  credential adds 100 free non-expiring signup units and unlocks Extended checks
+  and non-expiring prepaid credit packs from $5. No public server source (public
+  docs at `github.com/dotslug/docs`).'
+tags:
+- official
+- read-only
+- hosted
+list: mcp-servers
+added: '2026-12-09'
+category_order: 15
