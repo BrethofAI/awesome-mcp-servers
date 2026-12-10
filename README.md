@@ -98,10 +98,10 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[coding-tools-mcp](https://github.com/mybolide/coding-tools-mcp)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
   Desktop app (Rust and Tauri 2; Windows installer and an unsigned macOS build) that turns a project folder into an MCP workspace: read and search files, `apply_patch`, run shell commands (`exec_command`), Git status, diff, log and blame, and history-session tools that save progress under `docs/history-session/`. Writes, deletes and commands are confined to the workspace by a policy check (on Windows not an OS sandbox). Serves Streamable HTTP on 127.0.0.1 and can publish it through an frp or Cloudflare tunnel with OAuth, so ChatGPT and other remote clients can reach it; it can also proxy other MCP servers you configure. Free. A rewrite in a GitHub fork of xyTom/coding-tools-mcp; it declares Apache-2.0 in its package metadata, but the repo has no LICENSE file.  
-  <sub>★ 439 · v0.2.5 (2026-10-28)</sub>
+  <sub>★ 443 · v0.2.6 (2026-12-02)</sub>
 - **[obsidian](https://github.com/MarkusPfundstein/mcp-obsidian)** — 🏷️ community ⚠️ mutating 🔒 local  
   Read, search, edit and delete notes in your Obsidian vault, through the Local REST API community plugin (which must be installed and given an API key).  
-  <sub>★ 4.5k · last push 2026-08-31</sub>
+  <sub>★ 4.6k · last push 2026-08-31</sub>
 
 ## Web Search & Browsing
 
@@ -112,7 +112,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Communicate's public developer-docs server: three read-only tools for its developer guide, OpenAPI summary, and support contact. Hosted at `https://communicate.so/mcp`, no auth; it cannot reach workspaces or send messages. No public source.
 - **[context7](https://github.com/upstash/context7)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Upstash's up-to-date library documentation for coding agents (`resolve-library-id`, `query-docs`). Remote at `https://mcp.context7.com/mcp`; an API key is recommended.  
-  <sub>★ 65.3k · @upstash/context7-mcp@4.7.3 (2026-11-17)</sub>
+  <sub>★ 66k · @upstash/context7-mcp@4.9.6 (2026-12-06)</sub>
 - **[curlshot](https://curlshot.com/docs/guides/ai-agents)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   CurlShot screenshots of public web pages, two tools: `take_screenshot` renders a page in a real browser and returns PNG, JPEG, WebP, PDF or a scrolling video, with ads and cookie banners hidden by default; `list_devices` lists phone, tablet and desktop presets. Hosted at `https://curlshot.com/api/mcp` (API key as a Bearer token; `list_devices` works without one). Each successful render uses one screenshot of the monthly quota: free plan 100 a month with no card, paid plans from $19 a month. No public source.
 - **[docsy](https://github.com/getremcp/docsy-plugin)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
@@ -123,10 +123,10 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   <sub>★ 1.6k · v0.7.0 (2026-09-04)</sub>
 - **[exa](https://github.com/exa-labs/exa-mcp-server)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Exa web search and page fetch, plus advanced filtered search and multi-step agent_run research. Hosted at mcp.exa.ai with a free keyless rate-limited tier; OAuth or API key for higher limits and agent runs.  
-  <sub>★ 5.3k · last push 2026-11-21</sub>
+  <sub>★ 5.3k · last push 2026-12-02</sub>
 - **[firecrawl](https://github.com/firecrawl/firecrawl-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Scrape, search, map, and crawl websites into Markdown or schema-defined JSON; also browser interaction (click/type), an async research agent, and scheduled change monitors. Hosted keyless endpoint covers scrape/search/parse; other tools need a free or paid API key.  
-  <sub>★ 7.9k · v3.36.1 (2026-11-03)</sub>
+  <sub>★ 8k · v3.36.1 (2026-11-03)</sub>
 - **[mcpkit-yandex-wordstat](https://github.com/MCPKit-RU/yandex-wordstat-mcp)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   MCPKit's hosted server for Yandex Wordstat (`https://mcpkit.ru/mcp-wordstat/mcp`, OAuth to an MCPKit account): popular and related queries for seed terms, demand over time, regional demand and device filters for Yandex search. Three tools that find, explain and run commands. MCPKit is free for now; Yandex bills the statistics requests separately through your own Yandex Cloud account. The hosted service is closed source; the repo holds docs and examples.  
   <sub>★ 0 · last push 2026-11-08</sub>
@@ -134,7 +134,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Microsoft's hosted Learn MCP server (`https://learn.microsoft.com/api/mcp`): search official Microsoft/Azure docs, fetch full articles, search code samples. No auth, free; refreshed daily.
 - **[perplexity](https://github.com/perplexityai/modelcontextprotocol)** — 🏷️ official 🛡️ read-only ☁️ hosted 💰 paid  
   Perplexity's official server for its API Platform: web search, quick answers, deep research and reasoning, with citations. Hosted at `https://api.perplexity.ai/mcp` (OAuth or API key), or `npx @perplexity-ai/mcp-server` with an API key. Tool calls are billed at API rates.  
-  <sub>★ 2.7k · last push 2026-10-21</sub>
+  <sub>★ 2.7k · last push 2026-12-05</sub>
 - **[tavily](https://github.com/tavily-ai/tavily-mcp)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Tavily's agent search API: `tavily_search`, `tavily_extract`, `tavily_map`, `tavily_crawl`, `tavily_research`. Hosted at `https://mcp.tavily.com/mcp/` (API key or OAuth) or run locally with `npx tavily-mcp`; free account tier.  
   <sub>★ 2.5k · last push 2026-11-18</sub>
@@ -143,21 +143,21 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[agent-qa](https://github.com/vostride/agent-qa)** — 🆕 new 🏷️ official ⚠️ mutating 🔒 local  
   Local MCP server (20 tools) that lets a coding agent write, run and refine plain-sentence end-to-end tests of web apps (Playwright) and Android and iOS apps (Appium), and read each run's steps and screenshots. Bring your own model, local ones included; it keeps notes about your app between runs as files in git. Free; FSL-1.1-ALv2, source-available. Sends usage and error data to PostHog and Sentry unless `analytics.privacy: true` is set.  
-  <sub>★ 820 · v0.3.10 (2026-11-19)</sub>
+  <sub>★ 834 · v0.3.14 (2026-12-05)</sub>
 - **[browser-use](https://docs.browser-use.com/open-source/customize/integrations/mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Browser Use's own server. Local stdio (`uvx --from 'browser-use[cli]' browser-use --mcp`) gives direct browser tools (navigate, click, type, scroll, tabs, extract, screenshot) plus an autonomous agent tool that needs your OpenAI or Anthropic key. A hosted Cloud MCP at `https://api.browser-use.com/v3/mcp` (API key, pay-as-you-go credits) runs agent sessions in Browser Use's cloud.
 - **[chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — 🏷️ official ⚠️ mutating  
   Chrome DevTools team's server: control and inspect a live Chrome for automation, debugging (network, console, screenshots), and performance traces. Sends usage statistics to Google by default (`--no-usage-statistics` opts out).  
-  <sub>★ 58.8k · chrome-devtools-mcp-v1.13.0 (2026-11-11)</sub>
+  <sub>★ 61.4k · chrome-devtools-mcp-v1.15.0 (2026-12-02)</sub>
 - **[mac-mcp](https://github.com/bulutarkan/mac-mcp)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
   Whole-Mac control: native apps through macOS Accessibility (observe, click, type), Safari and Chrome tabs worked in the background, files with undo, screenshots, clipboard, Spotlight, scheduled tasks, paired Macs and iPhone Mirroring, and hand-off to agent CLIs such as Codex and Claude Code. Menu bar app plus a server on 127.0.0.1 (`npx @bulutarkan/mac-mcp install`, a curl installer, or an unnotarized .pkg); needs Accessibility, Screen Recording and Automation permissions. Switching from the default `standard` profile to `trusted` lets it run any shell command, AppleScript or page JavaScript as your user; it is not a sandbox. No telemetry; optional ngrok/Cloudflare tunnel for ChatGPT and voice via Edge TTS and Groq go online. MIT.  
-  <sub>★ 99 · v2.3.1-r5 (2026-10-28)</sub>
+  <sub>★ 102 · v2.3.1-r5 (2026-10-28)</sub>
 - **[playwright](https://github.com/microsoft/playwright-mcp)** — 🏷️ official ⚠️ mutating  
   Microsoft's official Playwright MCP. Multi-browser, accessibility-tree snapshots designed for agent loops.  
-  <sub>★ 40k · v0.0.86 (2026-11-18)</sub>
+  <sub>★ 40.6k · v0.0.86 (2026-11-18)</sub>
 - **[remcp](https://github.com/getremcp/remcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   Remote control of computers you pair to a ReMCP account: read, write, patch, move and delete files, run terminal commands and processes, drive native desktop apps through Accessibility/UI Automation and Chrome or Edge through CDP, take screenshots and screen recordings, read system diagnostics and edit DOCX/XLSX/PDF files, plus account tools to list, pair, disable and remove devices. Calls run with the full rights of the account running the agent and there is no per-call confirmation (a catastrophic-command blocklist is on by default; allowed folders are optional). You install an outbound-only device agent (`npx --yes @remcp/remcp@latest connect`, or a PowerShell bootstrap on Windows) and connect your client to `https://remcp.site/mcp` with ReMCP OAuth. File contents pass through ReMCP's backend and relay (not end-to-end encrypted); usage metrics are on unless you opt out. No public pricing page. Device client and runtime are MIT; the hosted backend's source is not public.  
-  <sub>★ 5 · v0.2.264 (2026-11-21)</sub>
+  <sub>★ 5 · v0.2.287 (2026-12-07)</sub>
 
 ## Source Control
 
@@ -165,7 +165,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Self-hosted Gitea instances; full repo + issue + PR control.
 - **[github](https://github.com/github/github-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   GitHub's official server: repos, issues, pull requests, Actions, code security, grouped into toolsets. Local binary or remote at `https://api.githubcopilot.com/mcp/`; `--read-only` drops all write tools.  
-  <sub>★ 34.7k · v2.2.0 (2026-11-16)</sub>
+  <sub>★ 35k · v2.3.0 (2026-11-24)</sub>
 - **[gitlab](https://docs.gitlab.com/user/model_context_protocol/mcp_server/)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   GitLab's built-in MCP server (beta) at `https://<instance>/api/v4/mcp` (gitlab.com, Self-Managed, Dedicated): issues, merge requests, work items, repository, CI, with opt-in wikis and code security toolsets. OAuth 2.0 with dynamic client registration. All tiers; Free is limited to 60 requests a minute.
 
@@ -175,7 +175,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Asana's hosted MCP server (`https://mcp.asana.com/v2/mcp`): tasks, projects, reports. OAuth; the old `/sse` beta endpoint was shut down on 2026-05-11.
 - **[atlassian](https://github.com/atlassian/atlassian-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Atlassian's official remote MCP server (`https://mcp.atlassian.com/v2/mcp`): Jira, Confluence, Jira Service Management, Bitbucket, Compass, Loom. OAuth 2.1 or API tokens; the legacy `/sse` endpoint was retired after 2026-06-30.  
-  <sub>★ 1.2k · last push 2026-11-19</sub>
+  <sub>★ 1.2k · last push 2026-12-01</sub>
 - **[linear](https://linear.app/docs/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Linear's hosted MCP server (`https://mcp.linear.app/mcp`; read-only variant at `/mcp/readonly`): issues, projects, cycles, comments. OAuth 2.1 or API key.
 - **[orbit](https://github.com/Noveum/orbit/blob/main/docs/mcp.md)** — 🏷️ official ⚠️ mutating ☁️ hosted  
@@ -187,17 +187,17 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[agent-notifications](https://github.com/777genius/agent-notifications)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
   Desktop notifications for coding agents (Claude, Codex, OpenCode, Gemini CLI, Cursor CLI, Qoder, Pi) on macOS, Linux and Windows, mostly driven by lifecycle hooks. The bundled MCP server, installed by the Claude and Codex setup, adds two tools: `notify` sends an attention, blocker or progress alert mid-task through the delivery you configured, and `notification_status` reads the configuration without sending. The project also offers sounds, click-to-focus and optional Slack, Discord, Telegram, Lark/Feishu or custom webhooks. Local Go binary over stdio; no account or hosted service. GPL-3.0-or-later.  
-  <sub>★ 835 · v1.51.4 (2026-11-11)</sub>
+  <sub>★ 843 · v1.51.6 (2026-12-04)</sub>
 - **[autoposting](https://docs.autoposting.ai/mcp/overview)** — 🏷️ official ⚠️ mutating ☁️ hosted 💰 paid  
   Draft, schedule, and publish social posts (X, LinkedIn, Instagram, Threads, YouTube), carousels, and video clips. Hosted at `https://app.autoposting.ai/mcp` (OAuth 2.1, 70 tools); also a local stdio CLI (`ap mcp`) that calls the same API. The tools you see depend on the scopes you grant, and some are destructive. Needs a paid Autoposting plan. No public server source or licence.
 - **[bulkpublish](https://github.com/azeemkafridi/bulkpublish-api/tree/main/mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Schedule and publish social posts to 15 platforms, upload media, and read analytics. 79 tools in the MIT stdio server (`@bulkpublish/mcp-server`); a 20-tool core set is hosted at `https://mcp.bulkpublish.com/mcp` (OAuth 2.1). There is a free plan.
 - **[discord](https://github.com/SaseQ/discord-mcp)** — 🏷️ community ⚠️ mutating  
   Discord bot (needs a bot token): send, edit, read, and react to messages and DMs; manage channels, roles, webhooks, events, invites, and forums; kick, ban, and timeout members.  
-  <sub>★ 615 · v1.0.0 (2026-03-16)</sub>
+  <sub>★ 639 · v1.0.0 (2026-03-16)</sub>
 - **[google-workspace](https://github.com/taylorwilsdon/google_workspace_mcp)** — 🏷️ community ⚠️ mutating  
   Gmail, Calendar, Drive, Docs, Sheets, Chat, Forms, Tasks, Apps Script and more behind one server (120+ tools in core/extended/complete tiers; --read-only available). Uses your own Google OAuth client.  
-  <sub>★ 3.6k · v2.6.0 (2026-11-19)</sub>
+  <sub>★ 3.6k · v2.9.0 (2026-12-06)</sub>
 - **[google-workspace-official](https://developers.google.com/workspace/guides/configure-mcp-servers)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Google's official remote servers, one per product: Gmail (drafts only, no send), Drive, Docs, Sheets, Slides, Calendar, Chat, People. Developer Preview; needs a Google Cloud project and your own OAuth client.
 - **[placecall](https://voygr.tech/placecall/)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
@@ -210,13 +210,13 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Synento's server for its live-video API, where every session is also its recording: a coding agent creates projects and sessions, mints short-lived connection tokens and restricted `rk_live_` server keys for your app, reads a session's manifest, checks that each participant's camera and mic tracks actually hold media (`verify_session`, and `run_media_check`, which runs a short synthetic call as real usage) and requests per-speaker transcripts of ended sessions. 13 tools. Hosted at `https://api.synento.com/mcp`; any client can connect and list the tools without signing in, and the first tool call opens an OAuth 2.1 sign-in where you pick the projects and permissions (or a dashboard agent token for headless clients); it cannot see owner keys, change billing or delete anything. Free plan of 10,000 participant-minutes and 60 transcript minutes a month, then $0.003 a participant-minute. No public server source.
 - **[telegram](https://github.com/chigwell/telegram-mcp)** — 🏷️ community ⚠️ mutating  
   Read and send Telegram messages, chats, contacts, and media as your own user account (Telethon session), not a bot.  
-  <sub>★ 2.1k · v3.3.28 (2026-11-22)</sub>
+  <sub>★ 2.1k · v3.3.63 (2026-12-06)</sub>
 
 ## Relational Databases
 
 - **[clickhouse](https://github.com/ClickHouse/mcp-clickhouse)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   ClickHouse's official server: `run_query`, `list_databases`, `list_tables` (plus chDB). Read-only by default; writes need `CLICKHOUSE_ALLOW_WRITE_ACCESS=true`, and destructive statements also need `CLICKHOUSE_ALLOW_DROP=true`. ClickHouse Cloud users can instead use the hosted remote MCP at `https://mcp.clickhouse.cloud/mcp` (OAuth, SELECT-only, enabled per service).  
-  <sub>★ 914 · v0.7.0 (2026-09-21)</sub>
+  <sub>★ 921 · v0.8.0 (2026-11-30)</sub>
 - **[mysql](https://github.com/benborla/mcp-server-mysql)** — 🏷️ community ⚠️ mutating  
   MySQL via one `mysql_query` tool: read-only by default; INSERT/UPDATE/DELETE each enabled by env flag. Multi-DB mode, SSH tunnelling, optional HTTP transport.  
   <sub>★ 2.2k · v2.0.9 (2026-06-19)</sub>
@@ -225,16 +225,16 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   <sub>★ 3.5k · v0.3.0 (2025-05-16)</sub>
 - **[supabase](https://github.com/supabase/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Supabase's official server (`https://mcp.supabase.com/mcp`): database, docs, and project tools. Scope it with `project_ref` and `read_only=true`.  
-  <sub>★ 3k · mcp-server-supabase-v0.19.0 (2026-11-20)</sub>
+  <sub>★ 3k · mcp-server-supabase-v0.21.0 (2026-11-26)</sub>
 
 ## NoSQL & Document Databases
 
 - **[mongodb](https://github.com/mongodb-js/mongodb-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   MongoDB's official server for databases and Atlas clusters: query, aggregation, CRUD, Atlas admin. Run it locally (`--readOnly` restricts it to read tools) or use the Atlas-managed hosted endpoint `https://mcp.mongodb.com` (OAuth; org-level read-only mode).  
-  <sub>★ 1.2k · v3.3.0 (2026-11-09)</sub>
+  <sub>★ 1.2k · v3.4.0 (2026-11-24)</sub>
 - **[neo4j](https://github.com/neo4j/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Neo4j's official local server: `read-cypher` and `write-cypher` tools against your graph; `NEO4J_MCP_READ_ONLY=true` disables writes. Aura users can instead use the hosted MCP for Aura (`https://<INSTANCE_ID>.mcp-instances.neo4j.io`, OAuth).  
-  <sub>★ 309 · v2.1.1 (2026-11-11)</sub>
+  <sub>★ 310 · v2.1.2 (2026-11-23)</sub>
 
 ## Vector & Memory Stores
 
@@ -247,10 +247,10 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   <sub>★ 605 · v0.2.6 (2025-08-14)</sub>
 - **[claimidx](https://github.com/claimidx/claimidx)** — 🏷️ official ⚠️ mutating  
   Shared index of known software failures and their fixes, for coding agents: ask before retrying, then record the fix. Runs locally (PyPI `claimidx`, Apache-2.0) but connects to a public commons at home.claimidx.com by default and syncs with it at session start. Since v0.7.14, publishing a claim to the commons asks for confirmation (earlier versions shared automatically); `CLAIMIDX_COMMONS=0` turns the commons off.  
-  <sub>★ 3 · v0.7.31 (2026-11-22)</sub>
+  <sub>★ 3 · v0.7.34 (2026-12-05)</sub>
 - **[contextstream](https://github.com/contextstream/mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Persistent memory and code search for coding agents: saves decisions, lessons, and plans across sessions. Indexing sends your source code to ContextStream's hosted service, and transcript saving and Git metadata capture are on by default. The client is MIT; the hosted backend is closed. Free tier: 10,000 credits a month, no card.  
-  <sub>★ 48 · v1.0.95 (2026-11-22)</sub>
+  <sub>★ 49 · v1.0.159 (2026-12-06)</sub>
 - **[moss](https://www.npmjs.com/package/@moss-tools/mcp-server)** — 🆕 new 🏷️ official ⚠️ mutating  
   Moss's server for its semantic search service (17 tools): semantic, keyword or hybrid search over your Moss indexes, run locally once an index has been downloaded into memory. It also creates, fills and deletes indexes and documents, builds indexes from local PDF or DOCX files (with OCR) and crawls websites into indexes. Runs locally over stdio (`npx -y @moss-tools/mcp-server`, currently a beta) and needs a Moss project ID and key; needs glibc Linux, macOS or Windows (no Alpine). Free Developer plan (1 project, 3 indexes), paid plans from $30 a month. The npm package is MIT and ships readable compiled JavaScript; its source repo is not public.
 - **[pinecone](https://github.com/pinecone-io/pinecone-mcp)** — 🏷️ official ⚠️ mutating  
@@ -268,7 +268,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Airtable's hosted MCP server (`https://mcp.airtable.com/mcp`): bases, tables, records. OAuth or personal access token.
 - **[apple-notes](https://github.com/sweetrb/apple-notes-mcp)** — 🏷️ community ⚠️ mutating 🔒 local  
   Read, search, create, edit, organise, and export Apple Notes on macOS via AppleScript, Shortcuts, and read-only access to the Notes database; no network requests.  
-  <sub>★ 198 · v2.16.11 (2026-11-21)</sub>
+  <sub>★ 211 · v2.16.14 (2026-12-06)</sub>
 - **[cloud-alter-ego](https://cloudalterego.cafeboon.com)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   Cloud Alter Ego's hosted connector gives every AI chat your rules, profile, contexts, journals and playbooks, kept as plain Markdown files in your own OneDrive, Google Drive, Dropbox, GitHub or Azure DevOps (9 tools: `start`, `open_context`, `log`, `remember`, `new_context`, `list_files`, `read_file`, `write_file`, `choose_repo`). It writes to that storage (journal lines after answers, new rules and contexts; on GitHub and Azure DevOps every change is a commit), and the maker says it passes files through memory only while a tool runs and keeps no content. Endpoint `https://cloudalterego.cafeboon.com/mcp` (Streamable HTTP, OAuth). The site lists no price. The hosted connector is closed source; the MIT repo is a separate Git-synced template for Claude Code and Codex.
 - **[google-calendar](https://github.com/nspady/google-calendar-mcp)** — 🏷️ community ⚠️ mutating  
@@ -284,7 +284,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Search your recorded screen text, audio transcripts, meetings, and activity summaries; can also control recording, run pipes, and edit memories. Reads your full screen and audio history, so grant it with care. Source-available under the Screenpipe Commercial License (not an OSI open-source licence).
 - **[tale](https://github.com/tale-project/tale)** — 🆕 new 🏷️ official ⚠️ mutating  
   Tale's own MCP endpoint (`/api/v1/mcp`) on a Tale team workspace: `get_knowledge` retrieves your organisation's knowledge passages, and agents can author, validate, save and run the workspace's automations (`run_automation` tests against mocks; `run_deployed` runs them live). Coding agents sign in through the browser (OAuth, on by default since v0.5.89), or a client sends a Bearer API key plus an `X-Organization-Slug` header; no public shared endpoint. MIT, free to self-host; managed Cloud instances come with the paid Enterprise plan.  
-  <sub>★ 47 · v0.5.107 (2026-11-16)</sub>
+  <sub>★ 50 · v0.5.113 (2026-12-02)</sub>
 - **[zapier](https://docs.zapier.com/mcp/home)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Zapier's hosted MCP server (`https://mcp.zapier.com/api/v1/connect`): 40,000+ actions across 9,000+ apps using the accounts you've connected in Zapier. OAuth or connection token (send it in a header, not the URL). Each successful call uses 2 tasks from your Zapier plan.
 
@@ -302,7 +302,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   <sub>★ 3 · last push 2026-08-12</sub>
 - **[imageat](https://github.com/incendies/imageat-mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted 💰 paid  
   imageat's server for generating images and video and for image edits (background removal, object eraser, relight, virtual try-on and more, one tool per edit). It also builds browser games and publishes them at a shareable link, and drafts, schedules or publishes posts to the Instagram, Facebook, LinkedIn and X accounts you connected in imageat's Social Hub. Hosted at `https://mcp.imageat.com/mcp` (OAuth), or run as `npx -y @imageat/mcp` with an imageat API key; both call imageat's API. Generation spends your plan's credits, then a prepaid API balance, and connecting needs one of the two. Official registry `io.github.incendies/imageat`. MIT.  
-  <sub>★ 0 · last push 2026-11-19</sub>
+  <sub>★ 0 · last push 2026-12-06</sub>
 - **[imagera](https://imagera.ai/mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted 💰 paid  
   Imagera's hosted server (`https://mcp.imagera.ai/mcp`, OAuth) for generating and editing images, video, voiceovers and music, and for multi-step jobs such as product photos, ads and reels; saved Character IDs keep a face, product or place consistent across shots. Runs spend the same credits as Imagera's studios, and the price is quoted before anything runs (`estimate_cost`, or `run_skill` with `confirm: false`). Using it from an AI assistant is part of the paid Pro plan. Official registry `ai.imagera/imagera`. No public server source; the MIT repo holds the plugin and skills.
 - **[inkroom](https://inkroom.ai/en/solutions/mcp-server)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted 💰 paid  
@@ -311,13 +311,13 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Kling's hosted server for its image and video models (`https://kling.ai/mcp/plugin`, Streamable HTTP; OAuth with a Kling Global account): text-to-image and image-to-image, text-to-video, image-to-video, multimodal reference video and motion control, task status, credit balance, media uploads, and creating, editing and deleting reusable Elements on your account. Generation spends only paid credits from your personal workspace; bonus credits and off-peak free generation do not work through MCP ([credit rules](https://kling.ai/app/mcp/guide)). China-region accounts use a separate server (`https://klingai.com/mcp/plugin`). The server source is not public; Kling's MIT client plugins and setup steps for Claude Code, GitHub Copilot CLI, VS Code, Antigravity CLI and Gemini CLI are in [klingai-tech/claude-plugin](https://github.com/klingai-tech/claude-plugin) (China accounts: [claude-plugin-cn](https://github.com/klingai-tech/claude-plugin-cn)). Official registry `io.github.klingai-dev/kling-ai`.
 - **[Magic Hour](https://github.com/magichourhq/magic-hour-mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   Magic Hour's hosted server (`https://mcp.magichour.ai/`, Streamable HTTP; OAuth or a Magic Hour API key) with 53 tools for making and editing images, video and audio: text-to-image and text-to-video, image-to-video, upscaling, background removal, subtitles, video translation, lip sync, talking photos, music, text-to-speech, and face, head and clothes swaps and voice cloning (those tools say to use only your own likeness or content you have consent for). It also checks, downloads and deletes projects on your account. Tools can be listed without signing in. Generations spend account credits; a free account starts with signup credits, and subscriptions and one-time credit packs add more ([pricing](https://magichour.ai/pricing)). Official registry `io.github.magichourhq/magic-hour`. Apache-2.0.  
-  <sub>★ 10 · last push 2026-11-22</sub>
+  <sub>★ 10 · last push 2026-12-06</sub>
 - **[mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** — 🏷️ community ⚠️ mutating 🔒 local  
   Drive Blender via Python — modify scenes, objects and materials, render views, import Poly Haven/Sketchfab assets, generate 3D models. Formerly blender-mcp; the PyPI package is now `mcp-for-blender`. Sends anonymous usage telemetry by default (`DISABLE_TELEMETRY=true` to turn it off).  
-  <sub>★ 35.4k · last push 2026-11-18</sub>
+  <sub>★ 37.6k · last push 2026-12-04</sub>
 - **[orkas-video-studio](https://github.com/Orkas-AI/Orkas-VideoStudio)** — 🏷️ official ⚠️ mutating  
   Local-first video toolkit for coding agents: compose, edit, generate, and assemble videos from an editable `plan.json` timeline, through a CLI and an MCP server. Early development: install from source, since the npm packages aren't published yet. Optional generation calls providers with your own keys. MIT.  
-  <sub>★ 350 · v2026.11.17 (2026-11-17)</sub>
+  <sub>★ 563 · v2026.11.27 (2026-11-27)</sub>
 - **[panda-greetings](https://github.com/Gerti05/panda-greetings-mcp)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   Panda Greetings' hosted server (`https://www.pandagreetings.com/mcp/designs`, no sign-in or key) with one tool, `find_card_designs`: give it an occasion (birthday, sympathy, Christmas and more) and optionally a message, and it returns up to four ready-made printed card designs with the message inside, each with a picture, a link to change and order it on pandagreetings.com (single or group card, mailed in the US) and the day a card ordered today would arrive. Free to use; you pay only if you order. The maker says the message isn't stored or logged. Official registry `com.pandagreetings/cards`. The hosted server is closed source; the MIT repo holds setup examples and docs.  
   <sub>★ 0 · last push 2026-10-10</sub>
@@ -327,7 +327,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Playable Gift's server (8 tools): makes a small browser game about one person from habits or inside jokes the sender supplies, returns a play link to share, and saves and revises self-written HTML games as private drafts. Hosted at `https://playablegift.com/mcp` with no sign-in; once the daily free pool for assistants is used up, it asks for an email-code sign-in or hands off to the website. Free within daily limits; optional subscription for more games. Its terms let it store and share, license or sell game content, including the names in it, after asking for consent. No public source.
 - **[sfxmint](https://github.com/sfxmint/sfxmint-mcp)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   SFXMint's server (4 tools): finds sound effects for apps and games by interface event, by one of 18 sets or by description, and returns permanent download URLs. Hosted at `https://sfxmint.com/mcp`; no account or key needed. Free use is MP3 with limits (20 lookups and 5 downloads a day per network; a free account's API key gives 100 lookups and 20 downloads a month); a one-time download pack ($9.90 for 30 days, $69 for a year) lifts the limits and adds WAV. Sounds are AI-generated or procedurally synthesized and dedicated to the public domain under CC0 1.0; SFXMint no longer makes new sounds. No public server source; the repo (connection docs and an Agent Skill) is CC0.  
-  <sub>★ 9 · last push 2026-11-17</sub>
+  <sub>★ 12 · last push 2026-11-26</sub>
 - **[videogen](https://github.com/video-gen/videogen-mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   VideoGen's server (50 tools): generate and edit videos, images, voiceovers, music and avatars, upload assets, run workflows and export editable projects. Hosted at `https://mcp.videogen.io/mcp` (OAuth or API key) or `npx @videogen/mcp` locally, which still calls the VideoGen API: prompts and assets go to VideoGen and actions can spend credits. Free plan with limits (watermarked exports). MIT. [MCP setup and client configuration](https://videogen.io/videogen-mcp).  
   <sub>★ 4 · last push 2026-11-17</sub>
@@ -336,39 +336,39 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[aws](https://github.com/awslabs/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   AWS's official MCP servers: an open-source monorepo of local servers (docs, IaC, Bedrock, S3, and more), plus the AWS-hosted AWS MCP Server (`https://aws-mcp.us-east-1.api.aws/mcp`, part of Agent Toolkit for AWS since May 2026) that calls any AWS API and searches AWS docs. No extra charge; you pay for the AWS resources used.  
-  <sub>★ 9.9k · 2026.11.20261119223057 (2026-11-20)</sub>
+  <sub>★ 10k · 2026.12.20261203101533 (2026-12-03)</sub>
 - **[azure](https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server)** — 🏷️ official ⚠️ mutating  
   Microsoft's official Azure MCP Server (GA in 2.0): tools for 45+ Azure service areas (storage, databases, monitoring/KQL, deployments). Runs locally via `npx -y @azure/mcp@latest server start`, NuGet, PyPI or Docker, or self-hosted remotely. Entra ID via Azure Identity, respects RBAC; `--read-only` blocks writes. MIT.
 - **[cloudflare](https://github.com/cloudflare/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Cloudflare's official API server (`https://mcp.cloudflare.com/mcp`): the whole Cloudflare API (~2,500 endpoints) through Code Mode `search`/`execute` tools. OAuth or API token. Cloudflare also runs product servers (docs, bindings, builds, observability, Radar, browser, logs) under `*.mcp.cloudflare.com`. Apache-2.0.  
-  <sub>★ 1.2k · last push 2026-11-21</sub>
+  <sub>★ 1.2k · last push 2026-12-07</sub>
 - **[datadog](https://docs.datadoghq.com/bits_ai/mcp_server/)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Datadog's hosted MCP server (per-site endpoints, e.g. US1 `https://mcp.datadoghq.com/api/unstable/mcp-server/mcp`; not GovCloud): logs, metrics, monitors, dashboards, incidents, chosen via `?toolsets=`. OAuth, access token or API+app keys; write tools need the `mcp_write` permission.
 - **[docker-mcp-gateway](https://github.com/docker/mcp-gateway)** — 🏷️ official ⚠️ mutating  
   Docker's MCP Toolkit CLI plugin (`docker mcp`): runs catalog MCP servers in isolated containers behind one gateway, with Docker Desktop secrets management.  
-  <sub>★ 1.6k · last push 2026-11-19</sub>
+  <sub>★ 1.7k · last push 2026-11-19</sub>
 - **[grafana](https://github.com/grafana/mcp-grafana)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Grafana's official server: dashboards, datasource queries, alerting, incidents, annotations. Can create and update dashboards, alerts and incidents; --disable-write makes it read-only. Grafana Cloud users can connect to the hosted https://mcp.grafana.com/mcp (OAuth) instead.  
-  <sub>★ 3.7k · v2.3.0 (2026-11-10)</sub>
+  <sub>★ 3.7k · v2.5.0 (2026-12-02)</sub>
 - **[helm](https://github.com/zekker6/mcp-helm)** — 🏷️ community 🛡️ read-only  
   Query Helm chart repositories and OCI registries: list charts and versions, read values, contents, dependencies and images. Cannot touch cluster releases. Public instance at https://mcp-helm.zekker.dev/mcp.  
-  <sub>★ 28 · v1.4.3 (2026-10-23)</sub>
+  <sub>★ 29 · v1.4.4 (2026-12-04)</sub>
 - **[kilobat](https://github.com/seifip/kilobat-cli)** — 🆕 new 🏷️ official ⚠️ mutating 🔒 local  
   macOS network diagnostics from the Kilobat CLI (`kilobat mcp`, local stdio): live per-app traffic, connection and DNS diagnosis, Wi-Fi signal and channels, speed and DNS benchmarks, traceroute, VPN leak checks, local devices, about 85 tools. Some tools change the Mac: set DNS servers, reconnect Wi-Fi, keep the Mac awake, AirDrop visibility, and (with the separate Kilobat Mac app) app and domain blocking, budgets and quotas; settings changes may ask for confirmation or admin rights. Network checks contact test endpoints; speed tests transfer data. Install with `brew install seifip/kilobat/kilobat` (macOS 14+, builds from source with Xcode 16+). No account. The CLI is free and GPL-3.0-only; the Mac app is a separate product with free and paid features.  
-  <sub>★ 6 · v0.45.1 (2026-11-02)</sub>
+  <sub>★ 8 · v0.45.1 (2026-11-02)</sub>
 - **[kubernetes](https://github.com/Flux159/mcp-server-kubernetes)** — 🏷️ community ⚠️ mutating  
   kubectl-equivalent operations on the configured cluster.  
-  <sub>★ 1.6k · v4.2.3 (2026-11-13)</sub>
+  <sub>★ 1.6k · v4.2.4 (2026-12-03)</sub>
 - **[Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   Lantern Works' server for comparing GPU rental prices across the providers it tracks: current hourly rates with their source and age, price changes, the cost of one GPU job, and the cheapest stack for a described workload. It also searches Lantern's directory of deals on agent services (compute, scraping, search, email, hosting). Most of those deals (166 of 202 on 2026-11-12) are affiliate links, marked as such in the feed, and redeem links go through Lantern's click-tracking redirect. Run it locally with `uvx lantern-works-deals-mcp` or use the hosted endpoint `https://lantern-works-mcp.lantern-works.workers.dev/mcp`; no account or key. The hosted server also registers webhooks that alert you when a price moves. MIT.  
-  <sub>★ 2 · last push 2026-11-23</sub>
+  <sub>★ 3 · last push 2026-12-04</sub>
 - **[remotify-mcp](https://github.com/onlsol/relay.remotify.run/tree/main/mcp)** — 🆕 new 🏷️ official ⚠️ mutating 🔒 local  
   Run shell commands on a remote machine without SSH, three tools: `remote_exec`, `remote_session_info` and `remote_session_reset`. You paste a `curl ... | bash` one-liner on the remote; it polls a relay over HTTPS and runs each command after a y/N prompt (supervised) or without asking (auto mode). Runs locally over stdio (`npx -y remotify-mcp@latest`) and uses Online Solution's free public relay at relay.remotify.run by default, or your own (Docker, `REMOTIFY_URL`). Commands and output pass through the relay, anyone holding the 128-bit session key can queue commands, and the relay supplies the wording of the status messages the tool returns to the assistant. No account or key. Apache-2.0.
 - **[saas-pro-max](https://saaspro.dev/docs/mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   SaaS Pro Max's server for its analytics and monitoring console (44 tools): web and product analytics, funnels, retention, people, errors, metrics, incidents, revenue and Meta ads reports. With write or admin scope it also creates apps, funnels, feature flags and alert rules, updates people and error status, creates ingest keys and runs Management API operations; protected actions wait for a member's passkey approval. Hosted at `https://saaspro.dev/api/mcp` (OAuth with PKCE; you grant read, write or admin scope for one organization, and your role still applies); also a stdio package (`npx -y @saaspro/mcp` with an access token). Free plan (50,000 events a month), paid plans from $12 a month. No public server source; the npm package is MIT, but the repo it links to is not public.
 - **[sentry](https://github.com/getsentry/toolkit)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Sentry's official server: issues, events, traces, logs, replays, releases, alerts and monitors; can update issues and projects, create teams and DSNs, and create or delete alert rules and monitors. Hosted at `https://mcp.sentry.dev/mcp` (OAuth) or stdio via `npx @sentry/mcp-server` for self-hosted Sentry; AI search tools need your own LLM key. Licence: FSL-1.1-Apache-2.0.  
-  <sub>★ 973 · 0.42.0 (2026-09-25)</sub>
+  <sub>★ 990 · 0.42.0 (2026-09-25)</sub>
 - **[shipvela](https://github.com/stefanautomateed/shipvela-codex)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Public beta. Create hosting projects, deploy a connected GitHub repo or a small static site, and read deployment status, build logs, and usage. Hosted at `https://shipvela.com/mcp` (OAuth with PKCE); free Hobby plan, and each publish counts against your plan's allowance. Plugin files are MIT per the README; the hosted service is proprietary.  
   <sub>★ 0 · last push 2026-10-05</sub>
@@ -386,28 +386,28 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Gateway to the API.market catalogue of 600+ third-party APIs (3,810+ tools: image and video generation, search, scraping, maps, data). Hosted at `https://api.market/api/mcp/gateway` (OAuth or API key). Calls can spend free-tier quota or pay-as-you-go wallet funds. Proprietary; no public source.
 - **[CloudGPU MCP](https://github.com/cloudgpu-app/cloudgpu-mcp)** — 🆕 new 🏷️ official ⚠️ mutating 💰 paid 🪙 crypto  
   CloudGPU's stdio server (`npx -y cloudgpu-mcp`) for renting GPUs by the minute from an MCP client: it quotes a GPU, rents it only after you confirm, uploads your code and data, runs the job, watches the logs, downloads the results and destroys the instance. It also calls CloudGPU's OpenAI-compatible model API. Machines come from CloudGPU's partner suppliers and independent hosts. Signs in with a CloudGPU API key, or through a connect link you approve in the browser with a spending limit. Job files and prompts go to CloudGPU. Everything is paid from a prepaid balance topped up by card or USDT (TRC-20) (see the [pricing](https://cloudgpu.app/pricing)). MIT.  
-  <sub>★ 2 · python-v0.1.0 (2026-11-13)</sub>
+  <sub>★ 2 · agent-desktop-2026.11.29 (2026-11-29)</sub>
 - **[huggingface](https://github.com/huggingface/hf-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Hugging Face's official server: Hub search and details, docs search, Gradio Spaces as tools, plus optional repo creation, Jobs and Sandboxes. Hosted at https://huggingface.co/mcp or run locally.  
-  <sub>★ 325 · v0.4.38 (2026-11-19)</sub>
+  <sub>★ 329 · v0.5.4 (2026-12-04)</sub>
 - **[plugmcp-directory](https://github.com/plugmcp-ai/plugmcp-mcp)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   One MCP server that finds the rest: search 70,000+ MCP servers and agent skills, compare them, and get the exact install config for Cursor, Claude, VS Code, Codex, Grok Bot and more (9 read-only tools). Hosted at `https://plugmcp.ai/mcp-server` with no required login, or run locally with `npx -y plugmcp-mcp`. Optional free `pb_live_` API key raises rate limits. Official registry name `ai.plugmcp/directory`. MIT. Published by PlugMCP.  
-  <sub>★ 2 · last push 2026-11-14</sub>
+  <sub>★ 2 · last push 2026-12-05</sub>
 - **[runapi](https://github.com/runapi-ai/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted 💰 paid  
   Browse a catalog of image, video, music, and text-to-speech models, check current pricing, and create and poll generation jobs. Hosted at `https://mcp.runapi.ai/mcp` (OAuth or API key) or local via `npx @runapi.ai/mcp`, whose catalog tools work without an API key; jobs spend prepaid pay-as-you-go credits.  
-  <sub>★ 56 · v0.17.0 (2026-10-29)</sub>
+  <sub>★ 58 · v0.18.0 (2026-11-30)</sub>
 
 ## Specialised / Vertical
 
 - **[agent-payment-node](https://github.com/nuanu-ai/agent-payment-node)** — 🆕 new 🏷️ official ⚠️ mutating 🪙 crypto  
   Agent Payment Node (APN), a local payment runtime for AI agents: wallets on EVM networks, Solana and TRON, balances, direct transfers, x402 purchases, gasless USDC transfers, bridges and swaps, each kept as a durable operation with status, resume and receipt tools. It spends real money. The owner sets per-asset caps in an allowlist policy, and commands that sign (transfers, EVM x402, swaps, bridges) don't run over MCP: the server returns the exact command for the owner to approve in a terminal. The exception is Solana x402 (`x402 solana pay`), which pays unattended within the owner's policy. Stdio server (`apn mcp serve`) for Apple Silicon macOS only, installed with `brew install nuanu-ai/tap/apn` (Node 24); wallet keys are encrypted with a secret held in the macOS Keychain, and payments go out to the blockchains and providers. The software is free; network and provider fees apply. MIT.  
-  <sub>★ 73 · v0.5.110 (2026-11-18)</sub>
+  <sub>★ 41 · v0.5.118 (2026-11-25)</sub>
 - **[aiagentcycle](https://github.com/aiagentcycle/aiagentcycle-mcp)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   Read-only server about AIAgentCycle, a Dutch company (trade name of Good Nature Vibe B.V.) that builds n8n automations and AI agents for small businesses: its services with indicative prices, the 190 systems it integrates, case studies, FAQ, contact details and full-text search over its website, in Dutch and English (10 tools). Covers only the company's own public content. Hosted at `https://mcp.aiagentcycle.com/mcp` (no login, free). MIT.  
   <sub>★ 0 · last push 2026-11-17</sub>
 - **[AIHOT](https://github.com/KKKKhazix/AIHOT)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   AIHOT's hosted server (`https://aihot.news/api/mcp`, Streamable HTTP; no account or key) with 11 read-only tools over its Chinese-language AI industry news: the latest 24-hour or 7-day items, search over the last 7 days, the current top 10 events and a story's timeline, its edited daily, weekly and monthly reports, and trackers for Codex, Claude, Antigravity and Grok usage-limit resets. Titles and summaries are written in Chinese. The site engine, including the MCP server, is open source under MIT; the reset trackers run only on the hosted site.  
-  <sub>★ 11.2k · last push 2026-11-23</sub>
+  <sub>★ 11.9k · last push 2026-12-06</sub>
 - **[blockvectra](https://github.com/blockvectra/mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted 🪙 crypto  
   BlockVectra's server for EVM chain access on 13 networks (Ethereum, Base, Arbitrum, BNB Chain, Polygon and others), 15 tools: search and read its docs, list chains with the JSON-RPC methods each allows, check live status, prices and cost estimates, and run read-only JSON-RPC calls. With an API key it also queries the Data API (balances, transfers, token holders, DEX swaps, NFTs) and broadcasts transactions signed elsewhere (`send_raw_transaction`); it does not sign or hold private keys. Hosted at `https://docs.blockvectra.com/mcp`; docs, chain lists, status and pricing need no key, and keyless RPC is limited to each chain's public methods. A key (sign up with GitHub, Google or an Ethereum wallet) includes 30 million free compute units per 30-day cycle; past that it is pay-as-you-go, funded only by sending USDC, USDT or USDG to your account's deposit address (eth_call works out to $1.50 per million calls). The MIT repo holds a stdio bridge and client configs; the hosted backend is not public.  
   <sub>★ 3 · v0.1.1 (2026-11-01)</sub>
@@ -422,7 +422,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Datacircle's hosted MCP over its benchmark of GTM data APIs (people, email and phone, companies, social media, e-commerce, real estate, web): list the APIs it tracks, and search every provider's plans with price per 1,000 results, rate limits and Datacircle's own score, best first (2 tools). Read-only, open to anyone with no key. Endpoint `https://api.datacircle.dev/mcp`. Docs: https://datacircle.dev/SKILL.md. No public server source.
 - **[dchub](https://github.com/azmartone67/dchub-mcp-server)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   DC Hub's server for data-center site selection and energy data. Start with `execute_plan`: give it the question and it picks and chains the other tools and returns one dated, cited answer. The tools cover facilities and markets, grid and interconnection queues, power, gas and energy prices, fiber, permitting and M&A deals, with DC Hub's Data Center Power Index (DCPI), a daily score of where data centers can get grid power across 300+ markets (97 tools). Also saves sites and shortlists, sets email and webhook alerts, and sends capacity introduction requests to providers. Hosted at `https://dchub.cloud/mcp`; previews need no key, a free key adds two full answers per tool per day (more with an email), and full results need a paid plan or credit pack, or a per-call Stripe payment on some tools. Logs every tool call, with its parameters, to DC Hub (kept 90 days). The MCP gateway is MIT; the data backend it calls is not public.  
-  <sub>★ 3 · v2.12.62 (2026-11-22)</sub>
+  <sub>★ 3 · v2.12.69 (2026-12-06)</sub>
 - **[EarlyLore](https://earlylore.com/mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   EarlyLore's hosted server (`https://earlylore.com/api/mcp`, HTTP) for product and idea research (11 tools): search a live catalog (`earlylore_search_products`), inspect or compare product dossiers (`earlylore_inspect_product`, `earlylore_compare_products`), read completed idea evaluations (`earlylore_get_evaluation`), and pull design or niche pricing benchmarks. A personal Bearer key (`el_live_…`) is required; tool access and quotas follow the account plan (the free plan includes limited catalog search and inspections; reading your own completed evaluations is available on all plans). Saving notes or triggering a new evaluation can write to your workspace. Traffic figures are estimates. No public server source.
 - **[fincept](https://docs.fincept.in)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted 💰 paid  
@@ -432,7 +432,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   <sub>★ 0 · last push 2026-11-17</sub>
 - **[google-ads-transparency-mcp](https://github.com/GeminiGeorge22/google-ads-transparency-mcp)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted 💰 paid  
   An advertiser's Google ads from Google's public Ads Transparency Center: give it website domains, advertiser IDs, Transparency Center links or exact advertiser names and get one row per ad with format, status (new, running or stopped within a window you set), first and last shown dates, days shown and the ad link, optionally filtered by country and with per-country stats. One read-only tool that runs the maker's Apify Actor `publicrecords/google-ads-transparency-scraper` (an unofficial scraper, not a Google API). Hosted by Apify at `https://mcp.apify.com?tools=publicrecords/google-ads-transparency-scraper` (Apify OAuth or your own Apify token), or a small MIT stdio proxy (`uvx google-ads-transparency-mcp-server` or `npx -y github:GeminiGeorge22/google-ads-transparency-mcp`) that lists the tool without a token and forwards calls to that endpoint. Billed to your Apify account: $1 per 1,000 ads plus $0.002 per run; Apify's free plan includes $5 of usage a month. The Actor's source is not public.  
-  <sub>★ 0 · last push 2026-11-03</sub>
+  <sub>★ 0 · last push 2026-11-25</sub>
 - **[GoVisit Tools](https://govisit.ai/en/docs/developers/mcp/overview)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   GoVisit's hosted travel-discovery server (`https://govisit.ai/mcp`, Streamable HTTP, no account or key) with 22 read-only tools: search destinations and places, read a place's overview, visit facts and sections, browse a destination's highlights, categories, activities and curated collections, find places near a place, and search GoVisit's published documentation. GoVisit's data licence allows attributed travel-planning use and forbids bulk extraction and resale. Official registry `ai.govisit/tools`. The hosted server is closed source.
 - **[holos33](https://github.com/aiagentcycle/holos33-mcp)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
@@ -452,10 +452,10 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   <sub>★ 0 · last push 2026-09-29</sub>
 - **[kleap](https://github.com/kleaphq/cli)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   No-code website builder: create, edit, and publish sites, manage files, site databases, and custom domains (including a `buy_domain` tool). Hosted at `https://kleap.co/api/mcp` (OAuth) or a local stdio server from the MIT CLI; read-only API keys are available. AI edits use Kleap credits; there is a free plan.  
-  <sub>★ 1 · last push 2026-11-09</sub>
+  <sub>★ 2 · last push 2026-11-09</sub>
 - **[lifeverse](https://github.com/lifeversegu/lifeverse-mcp)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   LifeVerse's public catalogue of its own AI products and interactive experiences (11 listed, such as a parallel-life story simulator, a sales-practice coach and A-share stock screening and backtest tools): four tools list, search, show and recommend products, returning descriptions and links to the LifeVerse site. Product content and tool descriptions are in Chinese. Some listed products are paid one-time purchases on LifeVerse (Alipay); the server only reads the public catalogue and has no access to accounts or orders. Hosted at `https://lifeverse.gufreelancer.com/api/mcp` (no account or key, free). No public server source; the MIT repo holds docs and client configs.  
-  <sub>★ 0 · last push 2026-11-16</sub>
+  <sub>★ 0 · last push 2026-11-27</sub>
 - **[llm-pulse](https://llmpulse.ai/features/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted 💰 paid  
   AI-search visibility analytics: brand mentions, citations, sentiment, and share of voice. With the write scope it can add prompts, competitors, tags, and annotations, generate content briefs, and launch audits. Hosted at `https://api.llmpulse.ai/api/v1/mcp` (OAuth 2.1; API key on Scale plan and above). Needs a paid LLM Pulse plan after a 14-day trial. The server source is private; the repo holds an MIT stdio wrapper.
 - **[looot](https://github.com/loootai/looot-mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted 💰 paid  
@@ -484,7 +484,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   OttoQuest's hosted server for US used cars (10 tools): cars for sale at US dealers with each car's market value and how far below it it's priced, VIN lookups with reported history and NHTSA recalls, values for cars without a VIN, market prices and listing times, and dealer inventory; it can also list, create and delete your own email deal alerts. Endpoint `https://ottoquest.com/api/mcp` (Streamable HTTP), sign-in with a free OttoQuest account over OAuth 2.1, no API key. Official registry `com.ottoquest/mcp`. Closed source.
 - **[PlushSource](https://github.com/quickman924/plushsource-mcp)** — 🆕 new 🏷️ official 🛡️ read-only 🔒 local  
   PlushSource's stdio server (`npx -y plushsource-mcp`, no key) for its facts-only directory of 55 custom plush manufacturers: filter by country, category, MOQ, certifications, accepted design inputs, products and OEM/ODM, compare two to five makers side by side, and draft an RFQ email from a project brief. The dataset ships inside the package and the server makes no network calls. Each fact comes from the manufacturer's own public pages; corrections go to the repo. Official registry `io.github.quickman924/plushsource-mcp`. MIT.  
-  <sub>★ 0 · last push 2026-11-13</sub>
+  <sub>★ 0 · last push 2026-11-27</sub>
 - **[pocket-drives](https://github.com/RevList/pocket-drives-mcp)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Search, quote, and check availability for peer-to-peer luxury, exotic, and EV car rentals from independent hosts (five US markets at listing time). Hosted at `https://pocketdrives.ai/mcp`, no auth; it does not book, which happens in the iOS app or on pocketdrives.ai. No public source or licence.  
   <sub>★ 0 · last push 2026-08-21</sub>
@@ -503,15 +503,14 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   <sub>★ 0 · v0.1.0 (2026-11-04)</sub>
 - **[statsnet](https://github.com/usenetstate/statsnet-mcp)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Company background checks worldwide: registration, executives, government contracts, courts, and finances (`search_companies`, `get_company`). Hosted at `https://statsnet.co/mcp` with no auth; it returns the public company card only, while contacts, relations, and exports need a Statsnet subscription through its separate REST API. No public server source.  
-  <sub>★ 0 · last push 2026-09-16</sub>
+  <sub>★ 1 · last push 2026-09-16</sub>
 - **[stripe](https://docs.stripe.com/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Stripe's hosted MCP server (`https://mcp.stripe.com`): payments, customers, subscriptions, refunds via OAuth or agent API keys. Refunds and outbound payments need human confirmation. From 2026-10-31 it accepts only Agent-tagged keys or OAuth.
 - **[synci](https://github.com/synciio/synci-mcp)** — 🏷️ official 🛡️ read-only ☁️ hosted 💰 paid  
   Read-only access to bank, brokerage, and crypto accounts connected through Synci: connection health, accounts, balance snapshots, transactions, and holdings (5 tools). Hosted at `https://api.synci.io/mcp` (OAuth; you pick which accounts the assistant sees); it cannot move money or trade. Needs an active Synci subscription. The repo holds docs and setup examples; no public server source or licence.  
   <sub>★ 0 · last push 2026-10-05</sub>
 - **[trends-mcp](https://github.com/trendsmcp-ai/Trends-MCP)** — 🏷️ official 🛡️ read-only ☁️ hosted  
-  Live trend data from Google Search, YouTube, TikTok, Reddit, Amazon, Wikipedia, news, app stores, npm, Steam, and more (`get_time_series`, `get_growth`, `get_top_trends`). Hosted at `https://api.trendsmcp.ai/mcp` or through the repo's MIT stdio adapter. Needs an API key, which comes with a free monthly quota.  
-  <sub>★ 49 · last push 2026-11-03</sub>
+  Live trend data from Google Search, YouTube, TikTok, Reddit, Amazon, Wikipedia, news, app stores, npm, Steam, and more (`get_time_series`, `get_growth`, `get_top_trends`). Hosted at `https://api.trendsmcp.ai/mcp` or through the repo's MIT stdio adapter. Needs an API key, which comes with a free monthly quota.
 - **[vaneform](https://github.com/vaneform/vaneform-mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   Vaneform's hosted server (`https://vaneform.com/mcp`, Streamable HTTP) for website research (10 tools): estimated monthly visits, trend, rank, top countries, traffic sources and registry facts for a domain (`lookup_domain`), side-by-side comparisons (`compare_bulk`, `compare_tld`), Google ads and AdSense research by domain or advertiser (`research_site`), a Pro-only US keyword brief, and a private research workspace where it saves queries and notes and monitors ads daily or weekly. Discovery is open; tool calls need a Vaneform API key, and a free account covers domain lookups. Traffic figures are third-party estimates. MIT server, CLI and agent skill.  
   <sub>★ 2 · last push 2026-11-14</sub>
@@ -522,19 +521,19 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[fastmcp](https://github.com/PrefectHQ/fastmcp)** — 🏷️ community  
   Python framework for MCP servers and clients, now under PrefectHQ. FastMCP 1.0 was incorporated into the official Python SDK in 2024; this is the actively maintained standalone project.  
-  <sub>★ 28.7k · v4.2.4 (2026-11-21)</sub>
+  <sub>★ 28.9k · v4.2.7 (2026-12-04)</sub>
 - **[mcp-go](https://github.com/modelcontextprotocol/go-sdk)** — 🏷️ official  
   Official Go SDK for MCP servers and clients, maintained with Google. Single-binary deployment friendly. Apache-2.0 for new code, MIT for existing code.  
-  <sub>★ 5.4k · v1.8.0 (2026-09-14)</sub>
+  <sub>★ 5.4k · v1.9.0 (2026-11-30)</sub>
 - **[mcp-python](https://github.com/modelcontextprotocol/python-sdk)** — 🏷️ official  
   Reference Python SDK (PyPI `mcp`). v2 renamed the decorator-based `FastMCP` class to `MCPServer`; standalone FastMCP is a separate project.  
-  <sub>★ 24.9k · v2.3.0 (2026-10-02)</sub>
+  <sub>★ 25.1k · v2.3.0 (2026-10-02)</sub>
 - **[mcp-typescript](https://github.com/modelcontextprotocol/typescript-sdk)** — 🏷️ official  
   Reference TypeScript / Node SDK. v2 ships as `@modelcontextprotocol/server` and `@modelcontextprotocol/client`; v1 `@modelcontextprotocol/sdk` is maintained on the `v1.x` branch.  
-  <sub>★ 13.8k · v2.4.0 (2026-10-23)</sub>
+  <sub>★ 13.9k · v2.4.0 (2026-10-23)</sub>
 - **[xmcp](https://github.com/basementstudio/xmcp)** — 🆕 new 🏷️ community  
   basement.studio's TypeScript framework for building and deploying MCP servers: tools, prompts and resources are picked up from files, with hot reload, middleware, HTTP and stdio transports, MCP Apps (React UI), auth integrations, and adapters for Next.js, Express, NestJS, Hono and other web frameworks. Start with `npx create-xmcp-app@latest`. The CLI sends anonymous build telemetry by default (turn it off with `XMCP_TELEMETRY_DISABLED=true`). Its docs are also searchable through a free, keyless, read-only server at `https://xmcp.dev/mcp`. MIT.  
-  <sub>★ 1.4k · @xmcp-dev/compiler@1.10.0 (2026-11-13)</sub>
+  <sub>★ 1.4k · @xmcp-dev/compiler@1.13.4 (2026-11-26)</sub>
 
 <!-- LIST:END -->
 
