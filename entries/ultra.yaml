@@ -1,0 +1,17 @@
+name: ultra
+slug: ultra
+url: https://github.com/ultramcp/ultra-plugins
+category: vector-memory-stores
+category_label: Vector & Memory Stores
+tagline: 'Ultra''s hosted remote MCP server for a team''s Ultra workspace: search and update
+  team knowledge, find and run shared skills, and create or find work cards within that
+  person''s workspace permissions. Streamable HTTP at `https://www.ultramcp.com/mcp` with
+  per-user OAuth.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-10'
+category_order: 10
+verified: '2026-12-10'
