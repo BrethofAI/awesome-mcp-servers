@@ -1,0 +1,21 @@
+name: Kuotia
+slug: kuotia
+url: https://kuotia.com/servidor-mcp/
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'Spanish taxes for autónomos (self-employed workers in Spain) from Kuotia, an
+  online gestoría. Hosted at `https://kuotia.com/mcp` (Streamable HTTP), listed in the
+  official MCP Registry as `com.kuotia/kuotia`. Four public tools need no auth: the tax
+  calendar with AEAT filing deadlines and direct-debit cutoffs (`kuotia_get_tax_calendar`),
+  cuota de autónomos and IRPF / net income estimates by region (`kuotia_estimate_reta`,
+  `kuotia_estimate_net_income`) and sourced guides (`kuotia_get_autonomo_guide`). Kuotia
+  clients can connect with OAuth to read their own tax status and send their gestor a
+  message they approve first. No public server source.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-11'
+category_order: 15
+verified: '2026-12-11'
