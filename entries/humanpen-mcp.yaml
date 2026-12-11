@@ -1,0 +1,16 @@
+name: humanpen-mcp
+slug: humanpen-mcp
+url: https://github.com/humanpen/humanpen-mcp
+category: productivity-notes
+category_label: Productivity & Notes
+tagline: Rewrite .docx/.pptx in place (including Arabic) while preserving formatting,
+  tables, images, citations, and formulas; whole document, selected passages, or
+  Turnitin/iThenticate AI-report targeting. Local via `npx -y humanpen-mcp`.
+tags:
+- community
+- mutating
+- local
+list: mcp-servers
+added: '2026-12-08'
+category_order: 11
+verified: '2026-12-08'
