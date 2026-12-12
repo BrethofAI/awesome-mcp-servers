@@ -1,0 +1,15 @@
+name: Klarr
+slug: klarr
+url: https://www.klarr.net/aide/connecteur-ia
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'Hosted remote MCP server (Streamable HTTP, OAuth) for independent restaurants to manage bookings, customers, menus and opening hours from an AI assistant. Endpoint `https://www.klarr.net/mcp`; each restaurant owner signs in with their own Klarr account, and actions are shown for confirmation before they run. Paid plans after a free trial without a card. No public server source.'
+tags:
+- official
+- mutating
+- hosted
+- paid
+list: mcp-servers
+added: '2026-12-12'
+category_order: 15
+verified: '2026-12-12'
