@@ -1,0 +1,21 @@
+name: Kite
+slug: kite
+url: https://kite.new/docs
+category: design-creative
+category_label: Design & Creative
+tagline: 'Kite''s hosted server (`https://kite.new/api/mcp`, Streamable HTTP, OAuth
+  sign-in in the browser, no key to copy) for its agent-first design canvas: agents
+  such as Claude, ChatGPT, Cursor or Codex read and draw real, editable layers (frames,
+  text, components, auto layout) in a Kite file the team edits live, and can export
+  frames as HTML, React or Tailwind. Writes to design files in the signed-in account.
+  Free plan (3 files, daily agent actions, no AI credits); Pro is paid. The server
+  is closed source; plugins for Claude Code, Codex and Cursor are at
+  github.com/kitedotnew/kite-agent-plugins.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-11-30'
+category_order: 12
+verified: '2026-11-30'
