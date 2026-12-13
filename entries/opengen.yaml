@@ -1,0 +1,17 @@
+name: OpenGen
+slug: opengen
+url: https://github.com/atomstobits/opengen
+category: design-creative
+category_label: Design & Creative
+tagline: 'Apache-2.0 multi-provider image, video & audio generation API gateway and
+  Streamable HTTP MCP server ([docs](https://opengen.dev/docs/mcp)). Hosted endpoints
+  at `https://opengen.dev/mcp` (read+write) and zero-auth read-only `https://opengen.dev/mcp/readonly`,
+  or run locally via CLI/BYOK, covering 33 model series, 54 variants, and 184 regional
+  routes across 12 providers.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-03'
+category_order: 12
