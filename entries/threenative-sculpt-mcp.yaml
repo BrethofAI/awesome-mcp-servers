@@ -1,0 +1,16 @@
+name: threenative-sculpt-mcp
+slug: threenative-sculpt-mcp
+url: https://github.com/ThreeNativeHQ/threenative-sculpt-mcp
+category: design-creative
+category_label: Design & Creative
+tagline: 'Local stdio server (`npx -y threenative-sculpt-mcp`) with twelve fail-closed
+  tools that guide and gate turning a reference image into user-owned procedural Three.js
+  source: `sculpt_plan`, `sculpt_spec_gate`, `sculpt_compare`, `sculpt_pass_gate` and rig
+  and animation gates. It evaluates plans, specs and captured frames; it never generates
+  source or launches a browser. Apache-2.0.'
+tags:
+- official
+- local
+list: mcp-servers
+added: '2026-12-04'
+category_order: 12
