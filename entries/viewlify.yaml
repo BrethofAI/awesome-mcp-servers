@@ -1,0 +1,20 @@
+name: Viewlify
+slug: viewlify
+url: https://viewlify.app/tiktok-data-api
+category: communication
+category_label: Communication
+tagline: 'Viewlify''s hosted server for public TikTok data (not affiliated with TikTok): find
+  the videos that beat their creator''s usual views and by how much, the videos, hashtags and
+  sounds rising by niche, shares per 1,000 views and view history. Endpoint `https://viewlify.app/api/mcp`
+  (Streamable HTTP). Without a key, the public tools return a 5-result preview; with a Bearer
+  key (`vf_live_...`, created in Settings > API & MCP, free plan included), full search across
+  the video database is pay as you go from a prepaid credit, and Pro and Agency plans add the
+  data of your own account. Read-only apart from topping up credit. Repo with the Claude Code
+  plugin, skills and the official registry file: https://github.com/benjaminb10/viewlify-mcp.
+  Official registry `io.github.benjaminb10/viewlify`.'
+tags:
+- official
+- hosted
+list: mcp-servers
+added: '2026-11-30'
+category_order: 7
