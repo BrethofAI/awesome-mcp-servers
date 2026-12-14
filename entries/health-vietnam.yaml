@@ -1,0 +1,23 @@
+name: Health Vietnam
+slug: health-vietnam
+url: https://github.com/healthvietnam/healthvietnam.com
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'Health Vietnam''s hosted server (`https://healthvietnam.com/mcp`, Streamable
+  HTTP; no account or key) with 5 read-only medical-reference and clinical-calculator
+  tools (`search_medical_guides`, `calculate_health_metric`, `get_clinical_methodology`,
+  `list_health_topics`, `get_medical_knowledge_graph`) across 8 live languages (`vi`,
+  `en`, `zh`, `km`, `lo`, `my`, `th`, `id`). Paired with 5 installable `SKILL.md`
+  agent skills, 16 browser-private clinical calculators (including WHO Asia-Pacific
+  BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, and HbA1c), and a 15-language markdown directory
+  under CC BY 4.0. The repository publishes the skills, client configs, OpenAPI 3.1
+  spec, and reference directory; the hosted MCP/API backend source is not published
+  in the repo.'
+tags:
+- official
+- read-only
+- hosted
+list: mcp-servers
+added: '2026-12-15'
+category_order: 15
+verified: '2026-12-15'
