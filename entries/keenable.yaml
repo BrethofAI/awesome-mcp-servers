@@ -6,7 +6,7 @@ category_label: Web Search & Browsing
 tagline: 'Keenable web search and page fetch over its own index: `search_web_pages`
   and `fetch_page_content` (up to 20 URLs per call, returned as markdown). Hosted
   at `https://api.keenable.ai/mcp` with an `X-API-Key` header (100K requests a month
-  free per organization); keyless use is rate-limited to 1,000 requests an hour per IP.
+  free per organization); keyless use is also available, with per-IP rate limits.
   With a key it also offers web monitors.'
 tags:
 - official
