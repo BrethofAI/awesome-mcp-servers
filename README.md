@@ -70,7 +70,7 @@ official one; if forks compete, the most active fork wins.
 - [Design & Creative](#design--creative) (16)
 - [Operations & Infrastructure](#operations--infrastructure) (15)
 - [AI & ML Platforms](#ai--ml-platforms) (7)
-- [Specialised / Vertical](#specialised--vertical) (45)
+- [Specialised / Vertical](#specialised--vertical) (46)
 - [Frameworks & SDKs for Building MCP Servers](#frameworks--sdks-for-building-mcp-servers) (5)
 
 <!-- The list below is generated from entries/*.yaml by scripts/gen_awesome_readme.py. Edit the YAML, not this section. -->
@@ -408,6 +408,8 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 - **[AIHOT](https://github.com/KKKKhazix/AIHOT)** — 🆕 new 🏷️ official 🛡️ read-only ☁️ hosted  
   AIHOT's hosted server (`https://aihot.news/api/mcp`, Streamable HTTP; no account or key) with 11 read-only tools over its Chinese-language AI industry news: the latest 24-hour or 7-day items, search over the last 7 days, the current top 10 events and a story's timeline, its edited daily, weekly and monthly reports, and trackers for Codex, Claude, Antigravity and Grok usage-limit resets. Titles and summaries are written in Chinese. The site engine, including the MCP server, is open source under MIT; the reset trackers run only on the hosted site.  
   <sub>★ 11.9k · last push 2026-12-06</sub>
+- **[AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec)** — 🆕 new 🏷️ official 🛡️ read-only  
+  AutoCat's stdio MCP server for Solana token risk: give it a ticker ($BONK, BONK) or a mint address and it returns price, market cap, FDV, liquidity, 24h volume, holders, the mint and freeze authority, the LP locked share, the top holder, and the RugCheck risk score with every open risk flag — plus a `structuredContent` object so an agent can reason over the numbers instead of re-parsing text. Its other two tools list the 176 free tools on autocatsol.com and decode 50 Solana errors with the log line, the meaning and the fix. Runs locally on Node >= 18.17 with zero dependencies (MIT); during a scan it calls DexScreener's and RugCheck's free public APIs, and it needs no wallet, API key, account or payment.
 - **[blockvectra](https://github.com/blockvectra/mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted 🪙 crypto  
   BlockVectra's server for EVM chain access on 13 networks (Ethereum, Base, Arbitrum, BNB Chain, Polygon and others), 15 tools: search and read its docs, list chains with the JSON-RPC methods each allows, check live status, prices and cost estimates, and run read-only JSON-RPC calls. With an API key it also queries the Data API (balances, transfers, token holders, DEX swaps, NFTs) and broadcasts transactions signed elsewhere (`send_raw_transaction`); it does not sign or hold private keys. Hosted at `https://docs.blockvectra.com/mcp`; docs, chain lists, status and pricing need no key, and keyless RPC is limited to each chain's public methods. A key (sign up with GitHub, Google or an Ethereum wallet) includes 30 million free compute units per 30-day cycle; past that it is pay-as-you-go, funded only by sending USDC, USDT or USDG to your account's deposit address (eth_call works out to $1.50 per million calls). The MIT repo holds a stdio bridge and client configs; the hosted backend is not public.  
   <sub>★ 3 · v0.1.1 (2026-11-01)</sub>
