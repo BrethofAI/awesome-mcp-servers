@@ -1,0 +1,21 @@
+name: AutoCat MCP
+slug: autocat-mcp
+url: https://github.com/ij8055563-wq/Autocat-mec
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'AutoCat''s stdio MCP server for Solana token risk: give it a ticker ($BONK,
+  BONK) or a mint address and it returns price, market cap, FDV, liquidity, 24h volume,
+  holders, the mint and freeze authority, the LP locked share, the top holder, and the
+  RugCheck risk score with every open risk flag — plus a `structuredContent` object so an
+  agent can reason over the numbers instead of re-parsing text. Its other two tools list
+  the 176 free tools on autocatsol.com and decode 50 Solana errors with the log line, the
+  meaning and the fix. Runs locally on Node >= 18.17 with zero dependencies (MIT); during a
+  scan it calls DexScreener''s and RugCheck''s free public APIs, and it needs no wallet, API
+  key, account or payment.'
+tags:
+- official
+- read-only
+list: mcp-servers
+added: '2026-12-15'
+category_order: 15
+verified: '2026-12-15'
