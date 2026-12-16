@@ -3,12 +3,14 @@ slug: magic-hour
 url: https://github.com/magichourhq/magic-hour-mcp
 category: design-creative
 category_label: Design & Creative
-tagline: 'Magic Hour''s hosted server (`https://mcp.magichour.ai/`, Streamable HTTP; OAuth or a
-  Magic Hour API key) with 53 tools for making and editing images, video and audio: text-to-image
-  and text-to-video, image-to-video, upscaling, background removal, subtitles, video translation,
+tagline: 'Connect to `https://mcp.magichour.ai/` over Streamable HTTP with
+  [OAuth or a Magic Hour API key](https://magichour.ai/mcp). To animate a still, check the
+  credit cost with `estimate_video` for `image-to-video`, submit once with `create_video_from_image`,
+  then pass the project ID to `wait_for_video_project`. Other tools include text-to-image
+  and text-to-video, upscaling, background removal, subtitles, video translation,
   lip sync, talking photos, music, text-to-speech, and face, head and clothes swaps and voice
-  cloning (those tools say to use only your own likeness or content you have consent for). It
-  also checks, downloads and deletes projects on your account. Tools can be listed without
+  cloning (those tools say to use only your own likeness or content you have consent for).
+  The server also checks, downloads and deletes projects on your account. Tools can be listed without
   signing in. Generations spend account credits; a free account starts with signup credits,
   and subscriptions and one-time credit packs add more ([pricing](https://magichour.ai/pricing)).
   Official registry `io.github.magichourhq/magic-hour`. Apache-2.0.'
