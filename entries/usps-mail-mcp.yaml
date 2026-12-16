@@ -1,0 +1,22 @@
+name: USPS Mail MCP
+slug: usps-mail-mcp
+url: https://github.com/FlicLabs/usps-mail-mcp
+category: communication
+category_label: Communication
+tagline: 'Zero-API-key Streamable HTTP (`https://mcpmails.com/mcp/physical`, 17 tools) and
+  zero-dependency Node.js stdio MCP server for real physical USPS mail: First-Class letters
+  ($2.49), Handwritten Letters in windowless envelopes with real Forever stamps ($5.99),
+  USPS Certified Mail with Electronic Return Receipt ($12.99), 4x6/6x9/6x11 photo postcards
+  ($1.99), self-mailers, and EDDM carrier-route drops. Read-only address verification,
+  postage quotes, and 300 DPI proof previews require no account or API key; live mailpieces
+  dispatch only after explicit payment via 1-click Stripe Checkout, HTTP x402 Base Mainnet
+  USDC, or a voucher code. Official MCP Registry `com.mcpmails/usps-certified-handwritten-postcards`.
+  MIT.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-16'
+category_order: 7
+verified: '2026-12-16'
