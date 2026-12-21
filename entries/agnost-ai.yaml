@@ -1,0 +1,20 @@
+name: agnost-ai
+slug: agnost-ai
+url: https://docs.agnost.ai/agnost-mcp-server
+category: ai-ml-platforms
+category_label: AI & ML Platforms
+tagline: 'Agnost AI''s official hosted server (`https://mcp.agnost.ai/mcp`, streamable HTTP,
+  OAuth 2.1 with dynamic client registration, Google sign-in) for querying your own AI
+  agents in production: conversations, tool call failures, patterns, evaluator scores,
+  datasets, experiment runs and alert history. It can also create and edit patterns and
+  evaluators, build experiments and create organizations and projects, so it writes to
+  your Agnost AI workspace. First-time users get a free project; the free plan covers
+  100,000 events a month and Pro is $499/month. Proprietary; no public server source.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-21'
+category_order: 14
+verified: '2026-12-21'
