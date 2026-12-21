@@ -1,168 +1,150 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "since": true,
  "changes": [
   {
-   "slug": "agent-qa",
-   "name": "agent-qa",
+   "slug": "agent-notifications",
+   "name": "agent-notifications",
    "kind": "release",
-   "detail": "v0.3.14 → v0.3.15 (2026-12-07)"
+   "detail": "v1.51.6 → v1.51.9 (2026-12-20)"
   },
   {
    "slug": "apple-notes",
    "name": "apple-notes",
    "kind": "release",
-   "detail": "v2.16.14 → v2.16.15 (2026-12-08)"
+   "detail": "v2.16.15 → v2.16.17 (2026-12-16)"
   },
   {
    "slug": "aws",
    "name": "aws",
    "kind": "release",
-   "detail": "2026.12.20261203101533 → 2026.12.20261209191324 (2026-12-10)"
+   "detail": "2026.12.20261209191324 → 2026.12.20261216105624 (2026-12-16)"
   },
   {
    "slug": "chrome-devtools",
    "name": "chrome-devtools",
    "kind": "release",
-   "detail": "chrome-devtools-mcp-v1.15.0 → chrome-devtools-mcp-v1.16.0 (2026-12-09)"
+   "detail": "chrome-devtools-mcp-v1.16.0 → chrome-devtools-mcp-v1.17.0 (2026-12-17)"
   },
   {
-   "slug": "claimidx",
-   "name": "claimidx",
-   "kind": "release",
-   "detail": "v0.7.34 → v0.7.37 (2026-12-08)"
-  },
-  {
-   "slug": "clickhouse",
-   "name": "clickhouse",
-   "kind": "release",
-   "detail": "v0.8.0 → v0.10.0 (2026-12-11)"
+   "slug": "chrome-devtools",
+   "name": "chrome-devtools",
+   "kind": "licence",
+   "detail": "Apache-2.0 → BSD-3-Clause"
   },
   {
    "slug": "context7",
    "name": "context7",
    "kind": "release",
-   "detail": "@upstash/context7-mcp@4.9.6 → @upstash/context7-mcp@4.9.9 (2026-12-10)"
+   "detail": "@upstash/context7-mcp@4.9.9 → @upstash/context7-mcp@4.9.15 (2026-12-18)"
   },
   {
    "slug": "contextstream",
    "name": "contextstream",
    "kind": "release",
-   "detail": "v1.0.159 → v1.0.167 (2026-12-11)"
+   "detail": "v1.0.167 → v1.0.182 (2026-12-20)"
   },
   {
    "slug": "dchub",
    "name": "dchub",
-   "kind": "release",
-   "detail": "v2.12.69 → v2.12.70 (2026-12-14)"
+   "kind": "archived",
+   "detail": "archived (last push 2026-12-16)"
+  },
+  {
+   "slug": "docker",
+   "name": "docker-mcp-gateway",
+   "kind": "archived",
+   "detail": "archived (last push 2026-11-19)"
   },
   {
    "slug": "fastmcp",
    "name": "fastmcp",
    "kind": "release",
-   "detail": "v4.2.7 → v4.2.9 (2026-12-12)"
+   "detail": "v4.2.9 → v4.2.10 (2026-12-15)"
   },
   {
-   "slug": "google-workspace",
-   "name": "google-workspace",
+   "slug": "github",
+   "name": "github",
    "kind": "release",
-   "detail": "v2.9.0 → v2.10.2 (2026-12-13)"
+   "detail": "v2.3.0 → v2.4.1 (2026-12-17)"
   },
   {
    "slug": "grafana",
    "name": "grafana",
    "kind": "release",
-   "detail": "v2.5.0 → v2.7.0 (2026-12-09)"
+   "detail": "v2.7.0 → v2.10.0 (2026-12-18)"
   },
   {
    "slug": "helm",
    "name": "helm",
    "kind": "release",
-   "detail": "v1.4.4 → v1.5.0 (2026-12-08)"
+   "detail": "v1.5.0 → v1.5.1 (2026-12-16)"
   },
   {
    "slug": "huggingface",
    "name": "huggingface",
    "kind": "release",
-   "detail": "v0.5.4 → v0.5.7 (2026-12-10)"
+   "detail": "v0.5.7 → v0.5.8 (2026-12-16)"
   },
   {
-   "slug": "kilobat",
-   "name": "kilobat",
-   "kind": "renamed",
-   "detail": "seifip/kilobat-cli → 72-Hands/kilobat-cli"
-  },
-  {
-   "slug": "kubernetes",
-   "name": "kubernetes",
+   "slug": "mcp-python",
+   "name": "mcp-python",
    "kind": "release",
-   "detail": "v4.2.4 → v4.2.5 (2026-12-07)"
-  },
-  {
-   "slug": "mcp-go",
-   "name": "mcp-go",
-   "kind": "release",
-   "detail": "v1.9.0 → v1.9.1 (2026-12-07)"
+   "detail": "v2.3.0 → v2.4.0 (2026-12-18)"
   },
   {
    "slug": "mcp-typescript",
    "name": "mcp-typescript",
    "kind": "release",
-   "detail": "v2.4.0 → v2.5.0 (2026-12-08)"
+   "detail": "v2.5.0 → v2.6.0 (2026-12-17)"
   },
   {
    "slug": "mongodb",
    "name": "mongodb",
    "kind": "release",
-   "detail": "v3.4.0 → v3.5.0 (2026-12-10)"
-  },
-  {
-   "slug": "neo4j",
-   "name": "neo4j",
-   "kind": "release",
-   "detail": "v2.1.2 → v2.2.0 (2026-12-10)"
-  },
-  {
-   "slug": "orkas-video-studio",
-   "name": "orkas-video-studio",
-   "kind": "release",
-   "detail": "v2026.11.27 → v2026.12.10 (2026-12-10)"
+   "detail": "v3.5.0 → v3.6.0 (2026-12-15)"
   },
   {
    "slug": "playwright",
    "name": "playwright",
    "kind": "release",
-   "detail": "v0.0.86 → v0.0.87 (2026-12-10)"
+   "detail": "v0.0.87 → v0.0.88 (2026-12-17)"
   },
   {
    "slug": "remcp",
    "name": "remcp",
    "kind": "release",
-   "detail": "v0.2.287 → v0.2.304 (2026-12-14)"
+   "detail": "v0.2.304 → v0.2.312 (2026-12-20)"
   },
   {
    "slug": "runapi",
    "name": "runapi",
    "kind": "release",
-   "detail": "v0.18.0 → v0.19.0 (2026-12-08)"
+   "detail": "v0.19.0 → v0.19.1 (2026-12-17)"
   },
   {
-   "slug": "tale",
-   "name": "tale",
+   "slug": "statsnet",
+   "name": "statsnet",
+   "kind": "renamed",
+   "detail": "usenetstate/statsnet-mcp → statsnethq/statsnet-mcp"
+  },
+  {
+   "slug": "supabase",
+   "name": "supabase",
    "kind": "release",
-   "detail": "v0.5.113 → v0.5.114 (2026-12-13)"
+   "detail": "mcp-server-supabase-v0.21.0 → mcp-server-supabase-v0.22.0 (2026-12-16)"
   },
   {
    "slug": "telegram",
    "name": "telegram",
    "kind": "release",
-   "detail": "v3.3.63 → v3.5.25 (2026-12-14)"
+   "detail": "v3.5.25 → v3.5.41 (2026-12-20)"
   },
   {
    "slug": "xmcp",
    "name": "xmcp",
    "kind": "release",
-   "detail": "@xmcp-dev/compiler@1.13.4 → @xmcp-dev/compiler@1.15.0 (2026-12-08)"
+   "detail": "@xmcp-dev/compiler@1.15.0 → @xmcp-dev/x402@1.5.3 (2026-12-17)"
   }
  ]
 }
