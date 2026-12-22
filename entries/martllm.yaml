@@ -1,0 +1,16 @@
+name: martllm
+slug: martllm
+url: https://martllm.com/docs/mcp
+category: ai-ml-platforms
+category_label: AI & ML Platforms
+tagline: 'Hosted MCP server over the models MartLLM resells (Claude, GPT, Gemini, Seedance, Kling, Veo, music and speech): `list_models` and `quote` price a request, `make_image`, `start_video`, `image_to_video` and the edit and upscale tools spend from a prepaid balance, and `get_balance` reads it. Failed requests cost nothing and `max_cost` refuses anything above a limit. Hosted at `https://api.martllm.com/mcp` (OAuth sign-in on `/mcp/connect`, or a bearer key); the read-only `https://api.martllm.com/mcp/public` needs no account and has `list_models`, `get_model` and `quote` only. Prices are usually below list because sellers compete per request; cancelled work is not billed. Proprietary, no public source; it is also an OpenAI- and Anthropic-compatible gateway. Charges per call, no monthly fee.'
+tags:
+- official
+- mutating
+- hosted
+- paid
+- crypto
+list: mcp-servers
+added: '2026-12-22'
+category_order: 14
+verified: '2026-12-22'
