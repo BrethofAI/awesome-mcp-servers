@@ -1,0 +1,34 @@
+name: mooncatcher-wire
+slug: mooncatcher-wire
+url: https://github.com/TEA-Core/mooncatcherwire-mcp
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'Mooncatcher Wire''s hosted MCP server (`https://www.mooncatcherwire.com/mcp`) for its
+  free live crypto news wire: top stories ranked by market impact, search, topic pages,
+  a daily AI digest and trading Signals, so agents can read the news without an API key.
+  Free. The companion repo has no LICENSE file.'
+tags:
+- official
+- read-only
+- hosted
+list: mcp-servers
+added: '2026-12-23'
+category_order: 15
+verified: '2026-12-23'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
