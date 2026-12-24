@@ -1,0 +1,21 @@
+name: Tenderline.uk
+slug: tenderline
+url: https://tenderline.uk/ai-assistant
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'Tenderline.uk''s hosted read-only server (`https://mcp.tenderline.uk/mcp`,
+  Streamable HTTP) for UK public procurement intelligence (8 public tools): search
+  live Find a Tender and Contracts Finder notices, inspect lot-level details and
+  competition, profile UK contracting authorities and winning suppliers, and look up
+  CPV codes. A Tenderline.uk account signed in via OAuth 2.1 is required (Open allows
+  25 requests/day with 5 rows per list; Pro provides 3,000 requests/day, full lists,
+  and 3 optional private workspace read tools). Published in the Official MCP Registry
+  as `uk.tenderline/supplier-mcp`; MIT client configuration and 4 skills live at
+  https://github.com/vividanalyticsuk/tenderline-ai-integrations. No public server source.'
+tags:
+- official
+- hosted
+list: mcp-servers
+added: '2026-12-24'
+category_order: 15
+verified: '2026-12-24'
