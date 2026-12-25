@@ -9,7 +9,7 @@ tagline: 'SportScore''s MCP server for football (soccer), basketball, cricket an
   player-stat leaders and team-stat rankings. Hosted at `https://mcp.sportscore.com/mcp` (Streamable HTTP, no
   sign-in), or run the MIT stdio server locally with `npx -y sportscore-mcp`; either way, calls go to the SportScore
   public API. No API key; the free tier requires a visible "Powered by SportScore" credit wherever the data is
-  shown and allows about 1,000 requests a day per IP. The local server sends one anonymous startup ping, which
+  shown and allows about 10,000 requests a day per IP. The local server sends one anonymous startup ping, which
   `SPORTSCORE_NO_TELEMETRY=1` turns off.'
 tags:
 - official
