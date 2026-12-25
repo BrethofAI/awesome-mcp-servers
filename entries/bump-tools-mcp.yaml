@@ -1,0 +1,17 @@
+name: Bump.fm Artist Audio & Rig Tools MCP
+slug: bump-tools-mcp
+url: https://github.com/BumpIntoPresent/bump-tools-mcp
+category: design-creative
+category_label: Design & Creative
+tagline: 'Official hosted Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`) exposing
+  all 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC,
+  DJ/stage rig, tuner, MIDI and hardware DSP tools from tools.bump.fm, plus 8 modular Agent
+  Skills. Requires a free Bump.fm Artist Account (OAuth 2.1 PKCE or Bearer token via
+  https://tools.bump.fm/mcp). MIT.'
+tags:
+- official
+- hosted
+list: mcp-servers
+added: '2026-12-25'
+category_order: 12
+verified: '2026-12-25'
