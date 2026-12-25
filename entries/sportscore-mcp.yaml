@@ -1,0 +1,20 @@
+name: sportscore-mcp
+slug: sportscore-mcp
+url: https://github.com/Backspace-me/sportscore-mcp
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'SportScore''s MCP server for football (soccer), basketball, cricket and tennis data (10 read-only
+  tools): live and recent matches (`get_matches`), a match with its timeline and lineups (`get_match_detail`),
+  team schedules, standings, top scorers, player statistics, knockout brackets, live tracker data, and basketball
+  player-stat leaders and team-stat rankings. Hosted at `https://mcp.sportscore.com/mcp` (Streamable HTTP, no
+  sign-in), or run the MIT stdio server locally with `npx -y sportscore-mcp`; either way, calls go to the SportScore
+  public API. No API key; the free tier requires a visible "Powered by SportScore" credit wherever the data is
+  shown and allows about 1,000 requests a day per IP. The local server sends one anonymous startup ping, which
+  `SPORTSCORE_NO_TELEMETRY=1` turns off.'
+tags:
+- official
+- read-only
+- hosted
+list: mcp-servers
+added: '2026-12-25'
+category_order: 15
