@@ -1,0 +1,19 @@
+name: AskSERP
+slug: askserp
+url: https://askserp.com/docs
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'AskSERP''s hosted server (`https://mcp.askserp.com/mcp`, OAuth with Google
+  sign-in) for reading your own Google Search Console, Google Analytics 4 and Bing Webmaster
+  data: search performance, URL inspection, sitemaps, Analytics reports, Bing crawl
+  health. It cannot change anything in those accounts. 15 free lookups, then a paid
+  plan. Google''s review of the app is pending, so sign-in shows a warning page for
+  now. No public server source.'
+tags:
+- official
+- read-only
+- hosted
+- paid
+list: mcp-servers
+added: '2026-12-26'
+category_order: 15
