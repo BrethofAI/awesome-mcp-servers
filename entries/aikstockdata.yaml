@@ -1,0 +1,22 @@
+name: AI K-Stock Data
+slug: aikstockdata
+url: https://aikstockdata.com/en/mcp
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'aikstockdata''s hosted server (`https://mcp.aikstockdata.com/mcp`, Streamable HTTP;
+  no auth, no API key, free) with 12 read-only tools over Korean listed companies:
+  settled T+1 closing prices and market caps for KOSPI, KOSDAQ and KONEX stocks, DART
+  filings with receipt times (HH:MM KST) and session (pre-open, intraday, after-close),
+  quarterly and provisional earnings, and market-adjusted price paths at +1 and +5
+  trading days after each filing type. The same operator (SB Co., Ltd., Seoul) publishes
+  the underlying JSON and CSV files at aikstockdata.com; there are no real-time quotes
+  (settled closes only). Code is MIT; data may be quoted non-commercially with attribution,
+  and commercial redistribution is not permitted. The MCP worker''s source is in the
+  project''s GitHub repository (na77tech-creator/aikstockdata).'
+tags:
+- official
+- read-only
+- hosted
+list: mcp-servers
+added: '2026-12-26'
+category_order: 15
