@@ -1,0 +1,20 @@
+name: pagefacet
+slug: pagefacet
+url: https://github.com/pagefacet/pagefacet-mcp
+category: web-search-browsing
+category_label: Web Search & Browsing
+tagline: 'Official PageFacet MCP server exposing five read-only tools for desktop (1440x900)
+  and mobile (390x844) screenshots, clean Markdown extraction, ComputedDesign tokens,
+  browser-free DNS/TLS site checks, and multi-page site dossiers. Hosted Streamable HTTP
+  endpoint at https://mcp.pagefacet.dev/mcp and local MIT stdio CLI (`pagefacet`);
+  requires a `pgf_` API key (`Authorization: Bearer` or `X-API-Key`) with a $0.30 cardless
+  non-expiring trial and per-request `cost_budget` caps.'
+tags:
+- official
+- readonly
+- hosted
+- local
+list: mcp-servers
+added: '2026-12-29'
+category_order: 3
+verified: '2026-12-29'
