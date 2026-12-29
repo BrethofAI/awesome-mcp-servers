@@ -1,0 +1,15 @@
+name: transcriptfeed
+slug: transcriptfeed
+url: https://github.com/transcriptfeed/transcriptfeed-mcp
+category: web-search-browsing
+category_label: Web Search & Browsing
+tagline: 'YouTube Transcript API and hosted Streamable HTTP MCP server (`https://transcriptfeed.com/mcp`, Official MCP Registry `io.github.transcriptfeed/transcriptfeed-mcp`) with 9 read-only tools: `youtube_get_account`, `youtube_get_transcript`, `youtube_batch_transcripts`, `youtube_get_video`, `youtube_get_channel_latest`, `youtube_list_channel_videos`, `youtube_get_playlist`, `youtube_search_videos`, and `youtube_get_comments`. Handshake and `tools/list` respond unauthenticated; `tools/call` accepts `Authorization: Bearer <key>` or `X-API-Key: <key>` (`TRANSCRIPTFEED_API_KEY`). Returns JSON, Markdown, SRT, text, and chapter-aware RAG chunks with 100 free trial credits (90 days, no card) and non-expiring PAYG packs ($10/5K to $450/500K). MIT stdio proxy, CLI, and live Dify Marketplace plugin; unaffiliated with Google LLC or YouTube.'
+tags:
+- official
+- hosted
+- read-only
+- paid
+list: mcp-servers
+added: '2026-12-29'
+category_order: 3
+verified: '2026-12-29'
