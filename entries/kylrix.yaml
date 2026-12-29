@@ -1,0 +1,15 @@
+name: Kylrix
+slug: kylrix
+url: https://github.com/Kylrix/kylrix
+category: productivity-notes
+category_label: Productivity & Notes
+tagline: 'Open-source (AGPL-3.0) local-first workspace, CLI, and MCP server for zero-exposure secrets and persistent agent memory. A vault keeps API keys and credentials out of prompts via scoped references; personal-keychain accounts are client-side encrypted, while managed accounts stay server-unwrappable until a personal factor is configured. Provides agent memory, ideas, goals, events, forms, flows, inboxes, and workspaces. Runs over stdio via `@kylrix/cli` or hosted Streamable HTTP with OAuth 2.1 at https://kylrix.tech/mcp, and is self-hostable in one container plus a volume. Free tier covers personal vault, sync, persistent memory, and basic MCP/API access; Pro and Teams add higher limits, team seats, and more workspaces and agent keys.'
+tags:
+- official
+- mutating
+- local
+- hosted
+list: mcp-servers
+added: '2026-12-29'
+category_order: 11
+verified: '2026-12-29'
