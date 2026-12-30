@@ -1,0 +1,18 @@
+name: FreshRemoteRoles
+slug: freshremoteroles
+url: https://freshremoteroles.com/developers/mcp
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: >-
+  Jobs checked for fully remote work, directly from company career pages.
+  Connect to `https://freshremoteroles.com/mcp` over Streamable HTTP without credentials.
+  Use `search_jobs` to find openings and `get_job` to read a full description.
+  The `list_filters` tool returns the available search options.
+  The service is free and read-only. The server source is private.
+tags:
+  - official
+  - read-only
+  - hosted
+list: mcp-servers
+added: '2026-12-30'
+category_order: 15
