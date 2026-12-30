@@ -1,0 +1,13 @@
+name: ChargebackDesk
+slug: chargebackdesk
+url: https://thechargebackdesk.com/assistants/mcp
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records and review the response. It is sent from our website, by your tap or Autopilot. Hosted Streamable HTTP remote MCP server at https://app.thechargebackdesk.com/mcp with OAuth sign-in; companion plugin at https://github.com/dheerajitbhu/chargebackdesk-plugin.'
+tags:
+- official
+- remote
+list: mcp-servers
+added: '2026-12-30'
+category_order: 15
+verified: '2026-12-30'
