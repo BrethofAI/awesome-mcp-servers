@@ -1,0 +1,15 @@
+name: gitlab-mcp
+slug: gitlab-mcp
+url: https://github.com/zereight/gitlab-mcp
+category: source-control
+category_label: Source Control
+category_order: 5
+tagline: 'Better than GitLab''s own server: works on self-managed and older GitLab, takes personal, project and group tokens, and has a read-only mode. Starts with about 40 tools and opens more of its 294 when they are needed, which saves context.'
+tags:
+- community
+- mutating
+- local
+rank: 2
+list: mcp-servers
+added: '2026-12-31'
+verified: '2026-12-31'

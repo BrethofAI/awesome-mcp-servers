@@ -1,0 +1,15 @@
+name: todoist
+slug: todoist
+url: https://github.com/Doist/todoist-mcp
+category: productivity-notes
+category_label: Productivity & Notes
+category_order: 11
+tagline: 'Todoist''s own server, and the most complete one for personal tasks. Hosted at `https://ai.todoist.net/mcp`: sign in with your Todoist account and your agent finds, adds, changes and completes tasks.'
+tags:
+- official
+- mutating
+- hosted
+rank: 2
+list: mcp-servers
+added: '2026-12-31'
+verified: '2026-12-31'

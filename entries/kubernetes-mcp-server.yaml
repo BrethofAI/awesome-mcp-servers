@@ -1,0 +1,15 @@
+name: kubernetes-mcp-server
+slug: kubernetes-mcp-server
+url: https://github.com/containers/kubernetes-mcp-server
+category: operations-infrastructure
+category_label: Operations & Infrastructure
+category_order: 13
+tagline: 'The Kubernetes server to take: it talks to the cluster itself instead of calling `kubectl`, works with any resource, and handles several clusters at once. OpenShift too. Set up Kubernetes permissions (RBAC) all the same; its own limits are best effort.'
+tags:
+- community
+- mutating
+- local
+rank: 4
+list: mcp-servers
+added: '2026-12-31'
+verified: '2026-12-31'

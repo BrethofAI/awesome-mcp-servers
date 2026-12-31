@@ -3,8 +3,7 @@ slug: linear
 url: https://linear.app/docs/mcp
 category: issue-trackers-project-management
 category_label: Issue Trackers & Project Management
-tagline: 'Linear''s hosted MCP server (`https://mcp.linear.app/mcp`; read-only variant
-  at `/mcp/readonly`): issues, projects, cycles, comments. OAuth 2.1 or API key.'
+tagline: 'Linear''s hosted MCP server (`https://mcp.linear.app/mcp`; read-only variant at `/mcp/readonly`): issues, projects, cycles, comments. OAuth 2.1 or API key.'
 tags:
 - official
 - mutating
@@ -13,3 +12,4 @@ list: mcp-servers
 added: '2026-04-30'
 category_order: 6
 verified: '2026-10-05'
+rank: 1

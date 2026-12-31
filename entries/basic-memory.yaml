@@ -3,8 +3,7 @@ slug: basic-memory
 url: https://github.com/basicmachines-co/basic-memory
 category: vector-memory-stores
 category_label: Vector & Memory Stores
-tagline: Long-term memory kept as plain Markdown files on your disk, which you can read and edit
-  yourself. Free to run locally (AGPL-3.0); a paid cloud version is optional.
+tagline: Long-term memory kept as plain Markdown files on your disk, which you can read and edit yourself. Free to run locally (AGPL-3.0); a paid cloud version is optional.
 tags:
 - official
 - mutating
@@ -13,3 +12,4 @@ list: mcp-servers
 added: '2026-12-31'
 category_order: 10
 verified: '2026-12-31'
+rank: 4

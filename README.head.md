@@ -1,6 +1,6 @@
 # awesome-mcp-servers
 
-> Working MCP servers for Claude Desktop, Claude Code, the Claude Agent SDK, and other MCP-compatible clients in 2026, each labelled with who publishes it, where it runs, and what it can change.
+> The best MCP servers for Claude Desktop, Claude Code, the Claude Agent SDK, and other MCP-compatible clients in 2026, each labelled with who publishes it, where it runs, and what it can change.
 
 Maintained by [Brethof AI](https://brethof.ai). Companion to
 [awesome-llms-txt](https://github.com/BrethofAI/awesome-llms-txt) and
@@ -27,9 +27,8 @@ payment. Licences are named when they are not OSI open source, or when
 there is no public source at all. Servers that are not here may still be
 good; [The Global Almanac](https://theglobalalmanac.com/) is the full catalog.
 
-Entries that stop working are removed by our weekly check. Where several
-builds of the same server exist, we link the most-recently-maintained
-official one; if forks compete, the most active fork wins.
+Inside a category the best one stands first. Where the official server is
+beaten by a community one, we list the one that is better.
 
 ## Legend
 

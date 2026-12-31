@@ -1,0 +1,15 @@
+name: hindsight
+slug: hindsight
+url: https://github.com/hindsightai/hindsight
+category: vector-memory-stores
+category_label: Vector & Memory Stores
+category_order: 10
+tagline: 'Memory an agent keeps by itself, shared between several agents, on your own machine. Scored highest of the memory systems in an independent December 2026 test (29 of 30), and was also the slowest and hungriest there: about 2.3 seconds a search and 1.7 GB of memory at rest. MIT.'
+tags:
+- official
+- mutating
+- local
+rank: 1
+list: mcp-servers
+added: '2026-12-31'
+verified: '2026-12-31'

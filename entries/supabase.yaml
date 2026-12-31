@@ -3,8 +3,7 @@ slug: supabase
 url: https://github.com/supabase/mcp
 category: relational-databases
 category_label: Relational Databases
-tagline: 'Supabase''s official server (`https://mcp.supabase.com/mcp`): database,
-  docs, and project tools. Scope it with `project_ref` and `read_only=true`.'
+tagline: 'Supabase''s official server (`https://mcp.supabase.com/mcp`): database, docs, and project tools. Scope it with `project_ref` and `read_only=true`.'
 tags:
 - official
 - mutating
@@ -13,4 +12,5 @@ list: mcp-servers
 added: '2026-09-29'
 category_order: 8
 verified: '2026-11-12'
-release_tag: '^mcp-server-supabase-v\d'
+release_tag: ^mcp-server-supabase-v\d
+rank: 4

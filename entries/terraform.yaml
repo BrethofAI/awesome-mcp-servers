@@ -1,0 +1,14 @@
+name: terraform
+slug: terraform
+url: https://github.com/hashicorp/terraform-mcp-server
+category: operations-infrastructure
+category_label: Operations & Infrastructure
+category_order: 13
+tagline: HashiCorp's own server. It gives your agent the real provider and module documentation from the Terraform Registry, so it writes configuration that exists instead of making it up. Also works with HCP Terraform workspaces.
+tags:
+- official
+- local
+rank: 6
+list: mcp-servers
+added: '2026-12-31'
+verified: '2026-12-31'

@@ -3,9 +3,7 @@ slug: notion
 url: https://developers.notion.com/guides/mcp/overview
 category: productivity-notes
 category_label: Productivity & Notes
-tagline: 'Notion''s hosted MCP server: search the workspace, read and edit pages in
-  Markdown. OAuth, respects each user''s existing permissions. (The self-hosted makenotion/notion-mcp-server
-  is no longer maintained.)'
+tagline: 'Notion''s hosted MCP server: search the workspace, read and edit pages in Markdown. OAuth, respects each user''s existing permissions. (The self-hosted makenotion/notion-mcp-server is no longer maintained.)'
 tags:
 - official
 - mutating
@@ -14,3 +12,4 @@ list: mcp-servers
 added: '2026-04-30'
 category_order: 11
 verified: '2026-10-05'
+rank: 1

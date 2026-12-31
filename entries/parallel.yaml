@@ -1,0 +1,15 @@
+name: parallel
+slug: parallel
+url: https://github.com/parallel-web/search-mcp
+category: web-search-browsing
+category_label: Web Search & Browsing
+category_order: 3
+tagline: 'Web search made for agents, and free to start: `https://mcp.parallel.ai/mcp` needs no account and no key. Its advanced search came first in an independent agent benchmark (87.0%). Searches and fetches whole pages.'
+tags:
+- official
+- read-only
+- hosted
+rank: 2
+list: mcp-servers
+added: '2026-12-31'
+verified: '2026-12-31'

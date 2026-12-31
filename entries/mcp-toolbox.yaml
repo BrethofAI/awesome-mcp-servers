@@ -3,8 +3,7 @@ slug: mcp-toolbox
 url: https://github.com/googleapis/mcp-toolbox
 category: relational-databases
 category_label: Relational Databases
-tagline: Google's open-source server for many databases at once, with ready-made tools for exploring
-  data and a framework for defining your own restricted ones.
+tagline: Google's open-source server for many databases at once, with ready-made tools for exploring data and a framework for defining your own restricted ones.
 tags:
 - official
 - mutating
@@ -12,3 +11,4 @@ list: mcp-servers
 added: '2026-12-31'
 category_order: 8
 verified: '2026-12-31'
+rank: 3
