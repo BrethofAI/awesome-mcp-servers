@@ -101,27 +101,27 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Apify's official server: thousands of ready-made scrapers and crawlers for websites, search engines, maps and social media. Hosted at `https://mcp.apify.com` or run locally; runs are billed to your Apify account.
 - **[brave-search](https://github.com/brave/brave-search-mcp-server)** — 🏷️ official 🛡️ read-only  
   Brave's official server for the Brave Search API: web, local, place, image, video, and news search, summarizer, and LLM-context retrieval; needs `BRAVE_API_KEY` (the free monthly credit requires a card on file). Replaces the archived reference Brave server.  
-  <sub>★ 1.6k · v2.2.0 (2026-11-19)</sub>
+  <sub>★ 1.7k · v2.2.0 (2026-11-19)</sub>
 - **[context7](https://github.com/upstash/context7)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Upstash's up-to-date library documentation for coding agents (`resolve-library-id`, `query-docs`). Remote at `https://mcp.context7.com/mcp`; an API key is recommended.  
-  <sub>★ 66k · @upstash/context7-mcp@4.9.6 (2026-12-06)</sub>
+  <sub>★ 67k · @upstash/context7-mcp@4.9.20 (2026-12-25)</sub>
 - **[duckduckgo](https://github.com/nickclyde/duckduckgo-mcp-server)** — 🏷️ community 🛡️ read-only  
   DuckDuckGo web search plus page fetch-and-parse; no API key, runs locally over stdio or HTTP, with built-in rate limiting.  
-  <sub>★ 1.6k · v0.7.0 (2026-09-04)</sub>
+  <sub>★ 1.6k · v0.8.0 (2026-12-23)</sub>
 - **[exa](https://github.com/exa-labs/exa-mcp-server)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Exa web search and page fetch, plus advanced filtered search and multi-step agent_run research. Hosted at mcp.exa.ai with a free keyless rate-limited tier; OAuth or API key for higher limits and agent runs.  
-  <sub>★ 5.3k · last push 2026-12-02</sub>
+  <sub>★ 5.4k · last push 2026-12-19</sub>
 - **[firecrawl](https://github.com/firecrawl/firecrawl-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Scrape, search, map, and crawl websites into Markdown or schema-defined JSON; also browser interaction (click/type), an async research agent, and scheduled change monitors. Hosted keyless endpoint covers scrape/search/parse; other tools need a free or paid API key.  
-  <sub>★ 8k · v3.36.1 (2026-11-03)</sub>
+  <sub>★ 8.2k · v3.36.1 (2026-11-03)</sub>
 - **[microsoft-learn](https://learn.microsoft.com/en-us/training/support/mcp)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Microsoft's hosted Learn MCP server (`https://learn.microsoft.com/api/mcp`): search official Microsoft/Azure docs, fetch full articles, search code samples. No auth, free; refreshed daily.
 - **[perplexity](https://github.com/perplexityai/modelcontextprotocol)** — 🏷️ official 🛡️ read-only ☁️ hosted 💰 paid  
   Perplexity's official server for its API Platform: web search, quick answers, deep research and reasoning, with citations. Hosted at `https://api.perplexity.ai/mcp` (OAuth or API key), or `npx @perplexity-ai/mcp-server` with an API key. Tool calls are billed at API rates.  
-  <sub>★ 2.7k · last push 2026-12-05</sub>
+  <sub>★ 2.7k · last push 2026-12-22</sub>
 - **[tavily](https://github.com/tavily-ai/tavily-mcp)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Tavily's agent search API: `tavily_search`, `tavily_extract`, `tavily_map`, `tavily_crawl`, `tavily_research`. Hosted at `https://mcp.tavily.com/mcp/` (API key or OAuth) or run locally with `npx tavily-mcp`; free account tier.  
-  <sub>★ 2.5k · last push 2026-11-18</sub>
+  <sub>★ 2.6k · last push 2026-12-24</sub>
 
 ## Browser Automation
 
@@ -129,10 +129,10 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Browser Use's own server. Local stdio (`uvx --from 'browser-use[cli]' browser-use --mcp`) gives direct browser tools (navigate, click, type, scroll, tabs, extract, screenshot) plus an autonomous agent tool that needs your OpenAI or Anthropic key. A hosted Cloud MCP at `https://api.browser-use.com/v3/mcp` (API key, pay-as-you-go credits) runs agent sessions in Browser Use's cloud.
 - **[chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — 🏷️ official ⚠️ mutating  
   Chrome DevTools team's server: control and inspect a live Chrome for automation, debugging (network, console, screenshots), and performance traces. Sends usage statistics to Google by default (`--no-usage-statistics` opts out).  
-  <sub>★ 61.4k · chrome-devtools-mcp-v1.15.0 (2026-12-02)</sub>
+  <sub>★ 64.9k · chrome-devtools-mcp-v1.17.0 (2026-12-17)</sub>
 - **[playwright](https://github.com/microsoft/playwright-mcp)** — 🏷️ official ⚠️ mutating  
   Microsoft's official Playwright MCP. Multi-browser, accessibility-tree snapshots designed for agent loops.  
-  <sub>★ 40.6k · v0.0.86 (2026-11-18)</sub>
+  <sub>★ 41.5k · v0.0.88 (2026-12-17)</sub>
 
 ## Source Control
 
@@ -142,7 +142,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Self-hosted Gitea instances; full repo + issue + PR control.
 - **[github](https://github.com/github/github-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   GitHub's official server: repos, issues, pull requests, Actions, code security, grouped into toolsets. Local binary or remote at `https://api.githubcopilot.com/mcp/`; `--read-only` drops all write tools.  
-  <sub>★ 35k · v2.3.0 (2026-11-24)</sub>
+  <sub>★ 35.6k · v2.4.2 (2026-12-22)</sub>
 - **[gitlab](https://docs.gitlab.com/user/model_context_protocol/mcp_server/)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   GitLab's built-in MCP server (beta) at `https://<instance>/api/v4/mcp` (gitlab.com, Self-Managed, Dedicated): issues, merge requests, work items, repository, CI, with opt-in wikis and code security toolsets. OAuth 2.0 with dynamic client registration. All tiers; Free is limited to 60 requests a minute.
 - **[serena](https://github.com/oraios/serena)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
@@ -154,7 +154,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Asana's hosted MCP server (`https://mcp.asana.com/v2/mcp`): tasks, projects, reports. OAuth; the old `/sse` beta endpoint was shut down on 2026-05-11.
 - **[atlassian](https://github.com/atlassian/atlassian-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Atlassian's official remote MCP server (`https://mcp.atlassian.com/v2/mcp`): Jira, Confluence, Jira Service Management, Bitbucket, Compass, Loom. OAuth 2.1 or API tokens; the legacy `/sse` endpoint was retired after 2026-06-30.  
-  <sub>★ 1.2k · last push 2026-12-01</sub>
+  <sub>★ 1.2k · last push 2026-12-21</sub>
 - **[linear](https://linear.app/docs/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Linear's hosted MCP server (`https://mcp.linear.app/mcp`; read-only variant at `/mcp/readonly`): issues, projects, cycles, comments. OAuth 2.1 or API key.
 - **[mcp-atlassian](https://github.com/sooperset/mcp-atlassian)** — 🆕 new 🏷️ community ⚠️ mutating  
@@ -166,26 +166,26 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[agent-notifications](https://github.com/777genius/agent-notifications)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
   Desktop notifications for coding agents (Claude, Codex, OpenCode, Gemini CLI, Cursor CLI, Qoder, Pi) on macOS, Linux and Windows, mostly driven by lifecycle hooks. The bundled MCP server, installed by the Claude and Codex setup, adds two tools: `notify` sends an attention, blocker or progress alert mid-task through the delivery you configured, and `notification_status` reads the configuration without sending. The project also offers sounds, click-to-focus and optional Slack, Discord, Telegram, Lark/Feishu or custom webhooks. Local Go binary over stdio; no account or hosted service. GPL-3.0-or-later.  
-  <sub>★ 843 · v1.51.6 (2026-12-04)</sub>
+  <sub>★ 847 · v1.51.11 (2026-12-26)</sub>
 - **[discord](https://github.com/SaseQ/discord-mcp)** — 🏷️ community ⚠️ mutating  
   Discord bot (needs a bot token): send, edit, read, and react to messages and DMs; manage channels, roles, webhooks, events, invites, and forums; kick, ban, and timeout members.  
-  <sub>★ 639 · v1.0.0 (2026-03-16)</sub>
+  <sub>★ 669 · v1.0.0 (2026-03-16)</sub>
 - **[google-workspace](https://github.com/taylorwilsdon/google_workspace_mcp)** — 🏷️ community ⚠️ mutating  
   Gmail, Calendar, Drive, Docs, Sheets, Chat, Forms, Tasks, Apps Script and more behind one server (120+ tools in core/extended/complete tiers; --read-only available). Uses your own Google OAuth client.  
-  <sub>★ 3.6k · v2.9.0 (2026-12-06)</sub>
+  <sub>★ 3.7k · v2.11.2 (2026-12-26)</sub>
 - **[google-workspace-official](https://developers.google.com/workspace/guides/configure-mcp-servers)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Google's official remote servers, one per product: Gmail (drafts only, no send), Drive, Docs, Sheets, Slides, Calendar, Chat, People. Developer Preview; needs a Google Cloud project and your own OAuth client.
 - **[slack](https://docs.slack.dev/ai/slack-mcp-server/)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Slack's hosted MCP server (`https://mcp.slack.com/mcp`): search channels, send messages, manage canvases. OAuth with per-tool scopes; workspace admins approve and manage access.
 - **[telegram](https://github.com/chigwell/telegram-mcp)** — 🏷️ community ⚠️ mutating  
   Read and send Telegram messages, chats, contacts, and media as your own user account (Telethon session), not a bot.  
-  <sub>★ 2.1k · v3.3.63 (2026-12-06)</sub>
+  <sub>★ 2.3k · v3.5.73 (2026-12-27)</sub>
 
 ## Relational Databases
 
 - **[clickhouse](https://github.com/ClickHouse/mcp-clickhouse)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   ClickHouse's official server: `run_query`, `list_databases`, `list_tables` (plus chDB). Read-only by default; writes need `CLICKHOUSE_ALLOW_WRITE_ACCESS=true`, and destructive statements also need `CLICKHOUSE_ALLOW_DROP=true`. ClickHouse Cloud users can instead use the hosted remote MCP at `https://mcp.clickhouse.cloud/mcp` (OAuth, SELECT-only, enabled per service).  
-  <sub>★ 921 · v0.8.0 (2026-11-30)</sub>
+  <sub>★ 938 · v0.10.0 (2026-12-11)</sub>
 - **[dbhub](https://github.com/bytebase/dbhub)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
   One small server for Postgres, MySQL, SQL Server, Oracle, SQLite, ClickHouse, DuckDB, MongoDB and more. It can write by default; set `readonly = true` to stop that. Also a maintained replacement for the archived reference Postgres server.
 - **[mcp-toolbox](https://github.com/googleapis/mcp-toolbox)** — 🆕 new 🏷️ official ⚠️ mutating  
@@ -195,19 +195,19 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   <sub>★ 2.2k · v2.0.9 (2026-06-19)</sub>
 - **[postgres-mcp](https://github.com/crystaldba/postgres-mcp)** — 🏷️ community ⚠️ mutating  
   Postgres MCP Pro (Crystal DBA): index tuning, EXPLAIN plans with hypothetical indexes, health checks, and schema-aware SQL. Unrestricted read/write mode, or a restricted read-only mode with time limits. Last PyPI release is v0.3.0 (May 2025); main has newer fixes.  
-  <sub>★ 3.5k · v0.3.0 (2025-05-16)</sub>
+  <sub>★ 3.6k · v0.4.0 (2026-12-25)</sub>
 - **[supabase](https://github.com/supabase/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Supabase's official server (`https://mcp.supabase.com/mcp`): database, docs, and project tools. Scope it with `project_ref` and `read_only=true`.  
-  <sub>★ 3k · mcp-server-supabase-v0.21.0 (2026-11-26)</sub>
+  <sub>★ 3.1k · mcp-server-supabase-v0.23.0 (2026-12-23)</sub>
 
 ## NoSQL & Document Databases
 
 - **[mongodb](https://github.com/mongodb-js/mongodb-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   MongoDB's official server for databases and Atlas clusters: query, aggregation, CRUD, Atlas admin. Run it locally (`--readOnly` restricts it to read tools) or use the Atlas-managed hosted endpoint `https://mcp.mongodb.com` (OAuth; org-level read-only mode).  
-  <sub>★ 1.2k · v3.4.0 (2026-11-24)</sub>
+  <sub>★ 1.2k · v3.6.0 (2026-12-15)</sub>
 - **[neo4j](https://github.com/neo4j/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Neo4j's official local server: `read-cypher` and `write-cypher` tools against your graph; `NEO4J_MCP_READ_ONLY=true` disables writes. Aura users can instead use the hosted MCP for Aura (`https://<INSTANCE_ID>.mcp-instances.neo4j.io`, OAuth).  
-  <sub>★ 310 · v2.1.2 (2026-11-23)</sub>
+  <sub>★ 311 · v2.2.0 (2026-12-10)</sub>
 
 ## Vector & Memory Stores
 
@@ -248,7 +248,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
   Reads a Figma file and hands a coding agent a simplified version of its layout and styling. The popular community alternative to the official Figma server.
 - **[mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** — 🏷️ community ⚠️ mutating 🔒 local  
   Drive Blender via Python — modify scenes, objects and materials, render views, import Poly Haven/Sketchfab assets, generate 3D models. Formerly blender-mcp; the PyPI package is now `mcp-for-blender`. Sends anonymous usage telemetry by default (`DISABLE_TELEMETRY=true` to turn it off).  
-  <sub>★ 37.6k · last push 2026-12-04</sub>
+  <sub>★ 41.9k · last push 2026-12-21</sub>
 - **[unity-mcp](https://github.com/CoplayDev/unity-mcp)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
   Lets an agent work in the Unity Editor: scenes, assets, C# scripts, tests and builds.
 
@@ -256,23 +256,23 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[aws](https://github.com/awslabs/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   AWS's official MCP servers: an open-source monorepo of local servers (docs, IaC, Bedrock, S3, and more), plus the AWS-hosted AWS MCP Server (`https://aws-mcp.us-east-1.api.aws/mcp`, part of Agent Toolkit for AWS since May 2026) that calls any AWS API and searches AWS docs. No extra charge; you pay for the AWS resources used.  
-  <sub>★ 10k · 2026.12.20261203101533 (2026-12-03)</sub>
+  <sub>★ 10.1k · 2026.12.20261221092635 (2026-12-21)</sub>
 - **[azure](https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server)** — 🏷️ official ⚠️ mutating  
   Microsoft's official Azure MCP Server (GA in 2.0): tools for 45+ Azure service areas (storage, databases, monitoring/KQL, deployments). Runs locally via `npx -y @azure/mcp@latest server start`, NuGet, PyPI or Docker, or self-hosted remotely. Entra ID via Azure Identity, respects RBAC; `--read-only` blocks writes. MIT.
 - **[cloudflare](https://github.com/cloudflare/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Cloudflare's official API server (`https://mcp.cloudflare.com/mcp`): the whole Cloudflare API (~2,500 endpoints) through Code Mode `search`/`execute` tools. OAuth or API token. Cloudflare also runs product servers (docs, bindings, builds, observability, Radar, browser, logs) under `*.mcp.cloudflare.com`. Apache-2.0.  
-  <sub>★ 1.2k · last push 2026-12-07</sub>
+  <sub>★ 1.3k · last push 2026-12-27</sub>
 - **[datadog](https://docs.datadoghq.com/bits_ai/mcp_server/)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Datadog's hosted MCP server (per-site endpoints, e.g. US1 `https://mcp.datadoghq.com/api/unstable/mcp-server/mcp`; not GovCloud): logs, metrics, monitors, dashboards, incidents, chosen via `?toolsets=`. OAuth, access token or API+app keys; write tools need the `mcp_write` permission.
 - **[grafana](https://github.com/grafana/mcp-grafana)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Grafana's official server: dashboards, datasource queries, alerting, incidents, annotations. Can create and update dashboards, alerts and incidents; --disable-write makes it read-only. Grafana Cloud users can connect to the hosted https://mcp.grafana.com/mcp (OAuth) instead.  
-  <sub>★ 3.7k · v2.5.0 (2026-12-02)</sub>
+  <sub>★ 3.8k · v2.10.0 (2026-12-18)</sub>
 - **[kubernetes](https://github.com/Flux159/mcp-server-kubernetes)** — 🏷️ community ⚠️ mutating  
   kubectl-equivalent operations on the configured cluster.  
-  <sub>★ 1.6k · v4.2.4 (2026-12-03)</sub>
+  <sub>★ 1.6k · v4.2.5 (2026-12-07)</sub>
 - **[sentry](https://github.com/getsentry/toolkit)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Sentry's official server: issues, events, traces, logs, replays, releases, alerts and monitors; can update issues and projects, create teams and DSNs, and create or delete alert rules and monitors. Hosted at `https://mcp.sentry.dev/mcp` (OAuth) or stdio via `npx @sentry/mcp-server` for self-hosted Sentry; AI search tools need your own LLM key. Licence: FSL-1.1-Apache-2.0.  
-  <sub>★ 990 · 0.42.0 (2026-09-25)</sub>
+  <sub>★ 1k · 0.42.0 (2026-09-25)</sub>
 - **[vercel](https://vercel.com/docs/agent-resources/vercel-mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Vercel's hosted MCP server (`https://mcp.vercel.com`): docs search, teams, projects, deployments and logs, Web Analytics; can deploy code and make purchases. OAuth; only Vercel-approved clients can connect. Acts with your full Vercel account access. All plans.
 
@@ -280,7 +280,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[huggingface](https://github.com/huggingface/hf-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Hugging Face's official server: Hub search and details, docs search, Gradio Spaces as tools, plus optional repo creation, Jobs and Sandboxes. Hosted at https://huggingface.co/mcp or run locally.  
-  <sub>★ 329 · v0.5.4 (2026-12-04)</sub>
+  <sub>★ 333 · v0.5.9 (2026-12-23)</sub>
 
 ## Specialised / Vertical
 
@@ -293,18 +293,18 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[fastmcp](https://github.com/PrefectHQ/fastmcp)** — 🏷️ community  
   Python framework for MCP servers and clients, now under PrefectHQ. FastMCP 1.0 was incorporated into the official Python SDK in 2024; this is the actively maintained standalone project.  
-  <sub>★ 28.9k · v4.2.7 (2026-12-04)</sub>
+  <sub>★ 29.1k · v4.2.11 (2026-12-22)</sub>
 - **[mcp-go](https://github.com/modelcontextprotocol/go-sdk)** — 🏷️ official  
   Official Go SDK for MCP servers and clients, maintained with Google. Single-binary deployment friendly. Apache-2.0 for new code, MIT for existing code.  
-  <sub>★ 5.4k · v1.9.0 (2026-11-30)</sub>
+  <sub>★ 5.5k · v1.9.1 (2026-12-07)</sub>
 - **[mcp-inspector](https://github.com/modelcontextprotocol/inspector)** — 🆕 new 🏷️ official 🔒 local  
   The official tool for testing and debugging an MCP server, in the browser, the terminal or a script.
 - **[mcp-python](https://github.com/modelcontextprotocol/python-sdk)** — 🏷️ official  
   Reference Python SDK (PyPI `mcp`). v2 renamed the decorator-based `FastMCP` class to `MCPServer`; standalone FastMCP is a separate project.  
-  <sub>★ 25.1k · v2.3.0 (2026-10-02)</sub>
+  <sub>★ 25.3k · v2.4.1 (2026-12-21)</sub>
 - **[mcp-typescript](https://github.com/modelcontextprotocol/typescript-sdk)** — 🏷️ official  
   Reference TypeScript / Node SDK. v2 ships as `@modelcontextprotocol/server` and `@modelcontextprotocol/client`; v1 `@modelcontextprotocol/sdk` is maintained on the `v1.x` branch.  
-  <sub>★ 13.9k · v2.4.0 (2026-10-23)</sub>
+  <sub>★ 14k · v2.6.0 (2026-12-17)</sub>
 
 <!-- LIST:END -->
 
