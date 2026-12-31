@@ -11,7 +11,7 @@ Maintained by [Brethof AI](https://brethof.ai). Companion to
 The Model Context Protocol ([spec](https://modelcontextprotocol.io)) lets
 LLM clients call out to external tools and data sources through a uniform
 interface. By 2026 there are thousands of MCP servers, and many hide what they
-actually do. This list holds only the ones we would tell a friend to connect.
+actually do. This list holds only the best of the best.
 Each of them is
 
 - **Real** — there is code to read or install, or a documented hosted
@@ -323,12 +323,12 @@ Where to look for new servers as the ecosystem grows.
 
 ## Contributing
 
-A tool is here because we would tell a friend to look at it, and for no
+A tool is here because it is the best of the best at its job, and for no
 other reason. We leave out what is merely fine, and we take out what has been
 overtaken. Nobody can pay for a place.
 
 **You use something great that is missing?** Open an issue with its link and
-tell us what makes it a must-see. Mistakes and dead links are welcome as issues too.
+tell us what makes it better than the ones here. Mistakes and dead links are welcome as issues too.
 Entries live as one YAML file each under `entries/`; this README is
 generated from them.
 

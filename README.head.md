@@ -11,7 +11,7 @@ Maintained by [Brethof AI](https://brethof.ai). Companion to
 The Model Context Protocol ([spec](https://modelcontextprotocol.io)) lets
 LLM clients call out to external tools and data sources through a uniform
 interface. By 2026 there are thousands of MCP servers, and many hide what they
-actually do. This list holds only the ones we would tell a friend to connect.
+actually do. This list holds only the best of the best.
 Each of them is
 
 - **Real** — there is code to read or install, or a documented hosted
