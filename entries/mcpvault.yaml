@@ -1,0 +1,15 @@
+name: mcpvault
+slug: mcpvault
+url: https://github.com/bitbonsai/mcpvault
+category: files-filesystem-local-data
+category_label: Files, Filesystem & Local Data
+category_order: 2
+tagline: 'The best way into an Obsidian vault when Obsidian is closed: it works on the Markdown files themselves and needs no plugin.'
+tags:
+- community
+- mutating
+- local
+added: '2026-12-31'
+verified: '2026-12-31'
+list: mcp-servers
+rank: 3

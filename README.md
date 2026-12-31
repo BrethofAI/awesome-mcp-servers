@@ -49,8 +49,8 @@ beaten by a community one, we list the one that is better.
 <!-- LIST:START -->
 ## Contents
 
-- [Reference servers (MCP steering group)](#reference-servers-mcp-steering-group) (6)
-- [Files, Filesystem & Local Data](#files-filesystem--local-data) (2)
+- [Reference servers (MCP steering group)](#reference-servers-mcp-steering-group) (3)
+- [Files, Filesystem & Local Data](#files-filesystem--local-data) (3)
 - [Documentation](#documentation) (1)
 - [Web Search & Browsing](#web-search--browsing) (6)
 - [Browser Automation](#browser-automation) (2)
@@ -74,26 +74,21 @@ beaten by a community one, we list the one that is better.
 
 Reference implementations maintained by the MCP steering group, kept in [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers). (Several earlier reference servers — github, slack, postgres, gdrive and others — have moved to their vendors' own MCP servers or the project's archive; we list them under their current homes as they're re-verified.)
 
-- **[fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** — 🏷️ official 🛡️ read-only  
-  Fetch a single URL and return its content as Markdown for the model.
 - **[filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** — 🏷️ official ⚠️ mutating 🔒 local  
   Read, write, and search files within explicitly-allowed directories.
+- **[fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** — 🏷️ official 🛡️ read-only  
+  Fetch a single URL and return its content as Markdown for the model.
 - **[git](https://github.com/modelcontextprotocol/servers/tree/main/src/git)** — 🏷️ official ⚠️ mutating 🔒 local  
   Read repository state, view diffs, run common git commands.
-- **[memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)** — 🏷️ official ⚠️ mutating 🔒 local  
-  Reference knowledge-graph memory server: entities, relations, and observations persisted to a local JSONL file.
-- **[sequentialthinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** — 🏷️ official 🛡️ read-only 🔒 local  
-  Helper that exposes a structured "think step by step" planning tool.
-- **[time](https://github.com/modelcontextprotocol/servers/tree/main/src/time)** — 🏷️ official 🛡️ read-only 🔒 local  
-  Current time and timezone conversion (`get_current_time`, `convert_time`).
 
 ## Files, Filesystem & Local Data
 
 - **[desktop-commander](https://github.com/wonderwhy-er/DesktopCommanderMCP)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
   Terminal commands, long-running processes, file search and precise file edits on your own computer. Powerful, so authorise with care.
-- **[obsidian](https://github.com/MarkusPfundstein/mcp-obsidian)** — 🏷️ community ⚠️ mutating 🔒 local  
-  Read, search, edit and delete notes in your Obsidian vault, through the Local REST API community plugin (which must be installed and given an API key).  
-  <sub>★ 4.6k · last push 2026-08-31</sub>
+- **[obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
+  The best way into an Obsidian vault while Obsidian is open. The plugin has the MCP server built in, so nothing else is installed: read, search and edit by heading, block or property.
+- **[mcpvault](https://github.com/bitbonsai/mcpvault)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
+  The best way into an Obsidian vault when Obsidian is closed: it works on the Markdown files themselves and needs no plugin.
 
 ## Documentation
 
@@ -207,7 +202,7 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[notion](https://developers.notion.com/guides/mcp/overview)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Notion's hosted MCP server: search the workspace, read and edit pages in Markdown. OAuth, respects each user's existing permissions. (The self-hosted makenotion/notion-mcp-server is no longer maintained.)
-- **[todoist](https://github.com/Doist/todoist-mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
+- **[todoist](https://github.com/todoist/todoist-mcp)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
   Todoist's own server, and the most complete one for personal tasks. Hosted at `https://ai.todoist.net/mcp`: sign in with your Todoist account and your agent finds, adds, changes and completes tasks.
 - **[zapier](https://docs.zapier.com/mcp/home)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Zapier's hosted MCP server (`https://mcp.zapier.com/api/v1/connect`): 40,000+ actions across 9,000+ apps using the accounts you've connected in Zapier. OAuth or connection token (send it in a header, not the URL). Each successful call uses 2 tasks from your Zapier plan.
@@ -252,10 +247,10 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 ## Specialised / Vertical
 
-- **[hubspot](https://developers.hubspot.com/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
-  HubSpot's hosted MCP server (`https://mcp.hubspot.com`): read and write CRM records, activities, content, campaigns and pipelines. OAuth with PKCE via an MCP connector you create in HubSpot. A local developer MCP server ships with the HubSpot CLI (`hs mcp setup`).
 - **[stripe](https://docs.stripe.com/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Stripe's hosted MCP server (`https://mcp.stripe.com`): payments, customers, subscriptions, refunds via OAuth or agent API keys. Refunds and outbound payments need human confirmation. From 2026-10-31 it accepts only Agent-tagged keys or OAuth.
+- **[hubspot](https://developers.hubspot.com/mcp)** — 🏷️ official ⚠️ mutating ☁️ hosted  
+  HubSpot's hosted MCP server (`https://mcp.hubspot.com`): read and write CRM records, activities, content, campaigns and pipelines. OAuth with PKCE via an MCP connector you create in HubSpot. A local developer MCP server ships with the HubSpot CLI (`hs mcp setup`).
 
 ## Frameworks & SDKs for Building MCP Servers
 

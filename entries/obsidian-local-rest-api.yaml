@@ -1,0 +1,15 @@
+name: obsidian-local-rest-api
+slug: obsidian-local-rest-api
+url: https://github.com/coddingtonbear/obsidian-local-rest-api
+category: files-filesystem-local-data
+category_label: Files, Filesystem & Local Data
+category_order: 2
+tagline: 'The best way into an Obsidian vault while Obsidian is open. The plugin has the MCP server built in, so nothing else is installed: read, search and edit by heading, block or property.'
+tags:
+- community
+- mutating
+- local
+added: '2026-12-31'
+verified: '2026-12-31'
+list: mcp-servers
+rank: 2
