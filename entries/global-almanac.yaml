@@ -1,0 +1,14 @@
+name: global-almanac
+slug: global-almanac
+url: https://theglobalalmanac.com/agents/
+category: web-search-browsing
+category_label: Web Search & Browsing
+tagline: For the question "which software should I use?". Your agent searches a catalog of software by need, platform and budget, compares products side by side and finds alternatives; each fact comes with the maker's own page it was taken from and the date it was checked. Where a maker runs a support agent, yours can ask it directly. Hosted at `https://api.theglobalalmanac.com/mcp`; needs a free account. Made by us, Brethof AI.
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-31'
+category_order: 3
+verified: '2026-12-31'

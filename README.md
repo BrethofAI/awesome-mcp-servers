@@ -52,7 +52,7 @@ official one; if forks compete, the most active fork wins.
 
 - [Reference servers (MCP steering group)](#reference-servers-mcp-steering-group) (6)
 - [Files, Filesystem & Local Data](#files-filesystem--local-data) (2)
-- [Web Search & Browsing](#web-search--browsing) (9)
+- [Web Search & Browsing](#web-search--browsing) (8)
 - [Browser Automation](#browser-automation) (3)
 - [Source Control](#source-control) (5)
 - [Issue Trackers & Project Management](#issue-trackers--project-management) (5)
@@ -61,7 +61,7 @@ official one; if forks compete, the most active fork wins.
 - [NoSQL & Document Databases](#nosql--document-databases) (2)
 - [Vector & Memory Stores](#vector--memory-stores) (4)
 - [Productivity & Notes](#productivity--notes) (6)
-- [Design & Creative](#design--creative) (4)
+- [Design & Creative](#design--creative) (5)
 - [Operations & Infrastructure](#operations--infrastructure) (8)
 - [AI & ML Platforms](#ai--ml-platforms) (1)
 - [Specialised / Vertical](#specialised--vertical) (2)
@@ -98,21 +98,17 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[apify](https://github.com/apify/apify-mcp-server)** — 🆕 new 🏷️ official ☁️ hosted  
   Apify's official server: thousands of ready-made scrapers and crawlers for websites, search engines, maps and social media. Hosted at `https://mcp.apify.com` or run locally; runs are billed to your Apify account.
-- **[brave-search](https://github.com/brave/brave-search-mcp-server)** — 🏷️ official 🛡️ read-only  
-  Brave's official server for the Brave Search API: web, local, place, image, video, and news search, summarizer, and LLM-context retrieval; needs `BRAVE_API_KEY` (the free monthly credit requires a card on file). Replaces the archived reference Brave server.  
-  <sub>★ 1.7k · v2.2.0 (2026-11-19)</sub>
 - **[context7](https://github.com/upstash/context7)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Upstash's up-to-date library documentation for coding agents (`resolve-library-id`, `query-docs`). Remote at `https://mcp.context7.com/mcp`; an API key is recommended.  
   <sub>★ 67k · @upstash/context7-mcp@4.9.20 (2026-12-25)</sub>
-- **[duckduckgo](https://github.com/nickclyde/duckduckgo-mcp-server)** — 🏷️ community 🛡️ read-only  
-  DuckDuckGo web search plus page fetch-and-parse; no API key, runs locally over stdio or HTTP, with built-in rate limiting.  
-  <sub>★ 1.6k · v0.8.0 (2026-12-23)</sub>
 - **[exa](https://github.com/exa-labs/exa-mcp-server)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Exa web search and page fetch, plus advanced filtered search and multi-step agent_run research. Hosted at mcp.exa.ai with a free keyless rate-limited tier; OAuth or API key for higher limits and agent runs.  
   <sub>★ 5.4k · last push 2026-12-19</sub>
 - **[firecrawl](https://github.com/firecrawl/firecrawl-mcp-server)** — 🏷️ official ⚠️ mutating ☁️ hosted  
   Scrape, search, map, and crawl websites into Markdown or schema-defined JSON; also browser interaction (click/type), an async research agent, and scheduled change monitors. Hosted keyless endpoint covers scrape/search/parse; other tools need a free or paid API key.  
   <sub>★ 8.2k · v3.36.1 (2026-11-03)</sub>
+- **[global-almanac](https://theglobalalmanac.com/agents/)** — 🆕 new 🏷️ official ⚠️ mutating ☁️ hosted  
+  For the question "which software should I use?". Your agent searches a catalog of software by need, platform and budget, compares products side by side and finds alternatives; each fact comes with the maker's own page it was taken from and the date it was checked. Where a maker runs a support agent, yours can ask it directly. Hosted at `https://api.theglobalalmanac.com/mcp`; needs a free account. Made by us, Brethof AI.
 - **[microsoft-learn](https://learn.microsoft.com/en-us/training/support/mcp)** — 🏷️ official 🛡️ read-only ☁️ hosted  
   Microsoft's hosted Learn MCP server (`https://learn.microsoft.com/api/mcp`): search official Microsoft/Azure docs, fetch full articles, search code samples. No auth, free; refreshed daily.
 - **[perplexity](https://github.com/perplexityai/modelcontextprotocol)** — 🏷️ official 🛡️ read-only ☁️ hosted 💰 paid  
@@ -239,15 +235,17 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 ## Design & Creative
 
-- **[figma](https://developers.figma.com/docs/figma-mcp-server/)** — 🏷️ official ⚠️ mutating ☁️ hosted  
-  Figma's official server: design context, variables, screenshots and Code Connect for design-to-code; write tools create and edit native Figma/FigJam content (beta). Remote at `https://mcp.figma.com/mcp` (all plans; only clients in Figma's MCP Catalog may connect) or via the desktop app (paid Dev/Full seat). Rate limits by plan and seat.
-- **[framelink-figma](https://github.com/GLips/Figma-Context-MCP)** — 🆕 new 🏷️ community 🛡️ read-only  
-  Reads a Figma file and hands a coding agent a simplified version of its layout and styling. The popular community alternative to the official Figma server.
+- **[unreal-engine](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor)** — 🆕 new 🏷️ official ⚠️ mutating 🔒 local  
+  Our favourite MCP server of all, built by Epic into Unreal Engine 5 itself (from 5.8). This is what MCP is for: your agent works inside the running editor, places and edits actors, builds Blueprints and widgets, authors materials, MetaSounds, Niagara effects and Sequencer scenes, profiles, and runs the tests. No extra server to install: the plugin comes with the engine and listens on `http://127.0.0.1:8000/mcp`, and you can add tools of your own. Epic still calls it experimental, so be careful when shipping a project with it.
 - **[mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** — 🏷️ community ⚠️ mutating 🔒 local  
   Drive Blender via Python — modify scenes, objects and materials, render views, import Poly Haven/Sketchfab assets, generate 3D models. Formerly blender-mcp; the PyPI package is now `mcp-for-blender`. Sends anonymous usage telemetry by default (`DISABLE_TELEMETRY=true` to turn it off).  
   <sub>★ 41.9k · last push 2026-12-21</sub>
+- **[figma](https://developers.figma.com/docs/figma-mcp-server/)** — 🏷️ official ⚠️ mutating ☁️ hosted  
+  Figma's official server: design context, variables, screenshots and Code Connect for design-to-code; write tools create and edit native Figma/FigJam content (beta). Remote at `https://mcp.figma.com/mcp` (all plans; only clients in Figma's MCP Catalog may connect) or via the desktop app (paid Dev/Full seat). Rate limits by plan and seat.
 - **[unity-mcp](https://github.com/CoplayDev/unity-mcp)** — 🆕 new 🏷️ community ⚠️ mutating 🔒 local  
   Lets an agent work in the Unity Editor: scenes, assets, C# scripts, tests and builds.
+- **[framelink-figma](https://github.com/GLips/Figma-Context-MCP)** — 🆕 new 🏷️ community 🛡️ read-only  
+  Reads a Figma file and hands a coding agent a simplified version of its layout and styling. The popular community alternative to the official Figma server.
 
 ## Operations & Infrastructure
 
