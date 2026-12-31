@@ -18,7 +18,7 @@ The project is a static list maintained by Brethof AI, organized into categories
 - [Communication](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#communication): Servers for desktop notifications, social media posting, and bulk publishing across multiple platforms.
 - [Relational Databases](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#relational-databases): MCP servers for ClickHouse, MySQL, Postgres, and Supabase relational database access.
 - [NoSQL & Document Databases](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#nosql--document-databases): Official MCP servers for MongoDB and Neo4j database and graph operations.
-- [Vector & Memory Stores](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#vector--memory-stores): Hosted knowledge bases and persistent memory stores for AI agents, including Brainattic and Brethof Brain.
+- [Vector & Memory Stores](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#vector--memory-stores): Hosted knowledge bases and persistent memory stores for AI agents.
 - [Productivity & Notes](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#productivity--notes): MCP servers for Airtable, Apple Notes, Cloud Alter Ego, and Google Calendar.
 - [Design & Creative](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#design--creative): MCP servers for ArtiGram, Cadre, Figma, and Framethrower.
 - [Operations & Infrastructure](https://github.com/BrethofAI/awesome-mcp-servers/blob/main/README.md#operations--infrastructure): MCP servers for AWS, Azure, Cloudflare, and Datadog.
