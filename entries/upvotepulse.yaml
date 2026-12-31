@@ -1,0 +1,14 @@
+name: upvotepulse
+slug: upvotepulse
+url: https://github.com/upvotepulse/upvotepulse-mcp
+category: search
+category_label: Search & Data
+tagline: 'Hosted Streamable HTTP MCP server (`https://upvotepulse.com/mcp`) and stdio proxy for read-only public Reddit data: subreddit listings, keyword search, single post lookup, nested comment trees, author overview, author activity, and saved monitor events (7 typed tools). Built for teams replacing retired Reddit `.rss` feeds (November 13, 2026) and ahead of the March 2027 public Data API cutoff. Discovery works unauthenticated; tool calls require an `UPVOTEPULSE_API_KEY` Bearer token with a recurring Free Developer tier (12,500 credits / 50 requests per month). MIT-licensed proxy and SDKs; unaffiliated with Reddit, Inc.'
+tags:
+- official
+- remote
+- read-only
+list: mcp-servers
+added: '2026-12-28'
+category_order: 6
+verified: '2026-12-28'
