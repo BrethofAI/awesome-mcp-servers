@@ -37,7 +37,6 @@ official one; if forks compete, the most active fork wins.
   Atlassian, etc.) or the project itself.
 - 🏷️ `community` — third-party server, not published by the company or
   project it connects to.
-- 🏷️ `brethof` — maintained by Brethof AI.
 - 🛡️ `read-only` — server cannot mutate anything in the connected system.
 - ⚠️ `mutating` — server can write, send, or modify state. Authorise with care.
 - 🔒 `local` — runs entirely on your machine, no remote calls during use.

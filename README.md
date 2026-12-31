@@ -37,7 +37,6 @@ official one; if forks compete, the most active fork wins.
   Atlassian, etc.) or the project itself.
 - 🏷️ `community` — third-party server, not published by the company or
   project it connects to.
-- 🏷️ `brethof` — maintained by Brethof AI.
 - 🛡️ `read-only` — server cannot mutate anything in the connected system.
 - ⚠️ `mutating` — server can write, send, or modify state. Authorise with care.
 - 🔒 `local` — runs entirely on your machine, no remote calls during use.
@@ -60,7 +59,7 @@ official one; if forks compete, the most active fork wins.
 - [Communication](#communication) (6)
 - [Relational Databases](#relational-databases) (6)
 - [NoSQL & Document Databases](#nosql--document-databases) (2)
-- [Vector & Memory Stores](#vector--memory-stores) (5)
+- [Vector & Memory Stores](#vector--memory-stores) (4)
 - [Productivity & Notes](#productivity--notes) (6)
 - [Design & Creative](#design--creative) (4)
 - [Operations & Infrastructure](#operations--infrastructure) (8)
@@ -213,8 +212,6 @@ Reference implementations maintained by the MCP steering group, kept in [modelco
 
 - **[basic-memory](https://github.com/basicmachines-co/basic-memory)** — 🆕 new 🏷️ official ⚠️ mutating 🔒 local  
   Long-term memory kept as plain Markdown files on your disk, which you can read and edit yourself. Free to run locally (AGPL-3.0); a paid cloud version is optional.
-- **[brethof-brain](https://brethof.ai/brain/)** — 🏷️ brethof ⚠️ mutating ☁️ hosted  
-  Persistent memory for AI agents across sessions, projects and machines. Every session opens with a brief — your standing rules, what each project is, where the last sessions stopped — and the records that bear on a prompt arrive with it. It curates itself into records per project, keeps the full chat history searchable, and adds notes, playbooks and an optional graph of decisions: each one dated, with its reason and what it replaced, returned alongside search results. Proven on twenty platforms, including Claude Code, Codex, Gemini CLI, GitHub Copilot CLI, OpenCode, OpenClaw and Hermes Agent on Linux and Windows, and Cline on Linux. Memory lives on your machine (local edition, Docker or Podman) or encrypted under a passphrase only you hold (hosted); each exchange is processed by our hub, which keeps none of it. Free tier; the client is source-available. Disclosure: maintained by us.
 - **[pinecone](https://github.com/pinecone-io/pinecone-mcp)** — 🏷️ official ⚠️ mutating  
   Pinecone's Developer MCP: search Pinecone docs, list, describe and create indexes, upsert and search records or documents, and rerank. Runs with `npx @pinecone-database/mcp` and an API key (docs search works without one). Works with document indexes (full-text search and/or integrated embedding) and integrated-inference indexes; search with your own vectors is not supported. Separately, each Pinecone Assistant is a hosted MCP endpoint for retrieving context.  
   <sub>★ 72 · v0.4.0 (2026-10-29)</sub>
