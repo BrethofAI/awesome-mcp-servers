@@ -1,0 +1,14 @@
+name: unity-mcp
+slug: unity-mcp
+url: https://github.com/CoplayDev/unity-mcp
+category: design-creative
+category_label: Design & Creative
+tagline: 'Lets an agent work in the Unity Editor: scenes, assets, C# scripts, tests and builds.'
+tags:
+- community
+- mutating
+- local
+list: mcp-servers
+added: '2026-12-31'
+category_order: 12
+verified: '2026-12-31'

@@ -1,0 +1,15 @@
+name: serena
+slug: serena
+url: https://github.com/oraios/serena
+category: source-control
+category_label: Source Control
+tagline: 'Gives a coding agent an IDE''s view of the code: finds, edits, renames and debugs by symbol
+  instead of by text search.'
+tags:
+- community
+- mutating
+- local
+list: mcp-servers
+added: '2026-12-31'
+category_order: 5
+verified: '2026-12-31'

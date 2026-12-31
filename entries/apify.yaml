@@ -1,0 +1,15 @@
+name: apify
+slug: apify
+url: https://github.com/apify/apify-mcp-server
+category: web-search-browsing
+category_label: Web Search & Browsing
+tagline: 'Apify''s official server: thousands of ready-made scrapers and crawlers for websites, search
+  engines, maps and social media. Hosted at `https://mcp.apify.com` or run locally; runs are billed
+  to your Apify account.'
+tags:
+- official
+- hosted
+list: mcp-servers
+added: '2026-12-31'
+category_order: 3
+verified: '2026-12-31'

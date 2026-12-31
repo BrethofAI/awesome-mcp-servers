@@ -1,0 +1,14 @@
+name: mcp-inspector
+slug: mcp-inspector
+url: https://github.com/modelcontextprotocol/inspector
+category: frameworks-sdks-for-building-mcp-servers
+category_label: Frameworks & SDKs for Building MCP Servers
+tagline: The official tool for testing and debugging an MCP server, in the browser, the terminal
+  or a script.
+tags:
+- official
+- local
+list: mcp-servers
+added: '2026-12-31'
+category_order: 16
+verified: '2026-12-31'

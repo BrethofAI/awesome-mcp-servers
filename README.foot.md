@@ -16,10 +16,21 @@ Where to look for new servers as the ecosystem grows.
 
 ## Contributing
 
-Open an issue with the server name, repo URL, the category it belongs to, and
-one paragraph on what makes it worth listing. Entries live as one YAML file
-each under `entries/`; this README is generated from them, so edit the YAML,
-not the list above. If you built the server, say so in the issue.
+A tool is here because we would tell a friend to look at it, and for no
+other reason. We leave out what is merely fine, and we take out what has been
+overtaken. Nobody can pay for a place.
+
+**You use something great that is missing?** Open an issue with its link and
+tell us what makes it a must-see. Mistakes and dead links are welcome as issues too.
+Entries live as one YAML file each under `entries/`; this README is
+generated from them.
+
+**You made the tool?** This list is our own choice, so we don't take
+submissions from makers here. Your place is with our two sister projects,
+which are open to every working product: add it to
+[The Global Almanac](https://theglobalalmanac.com/), the catalog, and
+launch it on [Debut Week](https://debutweek.com/submit/), where new software
+starts every Monday.
 
 ## License
 

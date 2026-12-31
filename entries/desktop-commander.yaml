@@ -1,0 +1,15 @@
+name: desktop-commander
+slug: desktop-commander
+url: https://github.com/wonderwhy-er/DesktopCommanderMCP
+category: files-filesystem-local-data
+category_label: Files, Filesystem & Local Data
+tagline: Terminal commands, long-running processes, file search and precise file edits on your own
+  computer. Powerful, so authorise with care.
+tags:
+- community
+- mutating
+- local
+list: mcp-servers
+added: '2026-12-31'
+category_order: 2
+verified: '2026-12-31'

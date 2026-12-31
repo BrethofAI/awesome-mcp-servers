@@ -1,0 +1,13 @@
+name: mcp-atlassian
+slug: mcp-atlassian
+url: https://github.com/sooperset/mcp-atlassian
+category: issue-trackers-project-management
+category_label: Issue Trackers & Project Management
+tagline: Jira and Confluence on Atlassian Cloud and on self-hosted Server/Data Center.
+tags:
+- community
+- mutating
+list: mcp-servers
+added: '2026-12-31'
+category_order: 6
+verified: '2026-12-31'

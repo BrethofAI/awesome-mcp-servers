@@ -1,0 +1,16 @@
+name: dbhub
+slug: dbhub
+url: https://github.com/bytebase/dbhub
+category: relational-databases
+category_label: Relational Databases
+tagline: One small server for Postgres, MySQL, SQL Server, Oracle, SQLite, ClickHouse, DuckDB, MongoDB
+  and more. It can write by default; set `readonly = true` to stop that. Also a maintained replacement
+  for the archived reference Postgres server.
+tags:
+- community
+- mutating
+- local
+list: mcp-servers
+added: '2026-12-31'
+category_order: 8
+verified: '2026-12-31'
