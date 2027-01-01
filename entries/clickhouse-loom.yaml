@@ -1,0 +1,19 @@
+name: clickhouse-loom
+slug: clickhouse-loom
+url: https://github.com/ClickHouse/loom
+category: vector-memory-stores
+category_label: Vector & Memory Stores
+tagline: 'Self-hosted, Apache-2.0 memory server that a team''s coding agents share. Memories
+  link to the symbols and files they are about, follow renames, and read changed or missing
+  when that code changes instead of being served as current. The same server holds a code
+  index (definitions, callers, change impact), document search and decision records, stored
+  in your own ClickHouse. Claude Code and Codex plugins capture the session through hooks.
+  Disclosure: submitted by a ClickHouse employee.'
+tags:
+- official
+- mutating
+- local
+list: mcp-servers
+added: '2026-12-17'
+category_order: 10
+verified: '2026-12-17'
