@@ -1,0 +1,19 @@
+name: Eventtia
+slug: eventtia
+url: https://www.eventtia.com/mcp-server/
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'Eventtia''s hosted server (`https://connect-mcp.eventtia.com/mcp`, Streamable
+  HTTP) for event management (51 tools: 26 read, 22 write, 3 delete): events, attendees,
+  registrations, agendas, check-ins and payments. OAuth 2.1 with dynamic client registration
+  (no API key); acts with the signed-in Eventtia user''s permissions. Docs and client configs
+  in [Eventtia/connect-mcp-server](https://github.com/Eventtia/connect-mcp-server) (MIT);
+  no public server source.'
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-03'
+category_order: 15
+verified: '2026-12-03'
