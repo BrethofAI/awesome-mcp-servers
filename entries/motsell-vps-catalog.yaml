@@ -1,0 +1,16 @@
+name: motsell-vps-catalog
+slug: motsell-vps-catalog
+url: https://github.com/motsell/vps-catalog-mcp
+category: operations-infrastructure
+category_label: Operations & Infrastructure
+category_order: 13
+tagline: >-
+  Official read-only Go stdio MCP server (MIT, go-sdk v1.7.0) exposing
+  find_vps_plans to filter live MOTSELL catalog.json KVM NVMe VPS plans
+  by CPU, RAM, disk, or plan code and term with no API key or location filter.
+tags:
+- official
+- read-only
+- local
+list: mcp-servers
+added: '2026-12-31'
